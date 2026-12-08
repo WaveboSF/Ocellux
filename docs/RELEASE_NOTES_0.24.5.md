@@ -45,6 +45,16 @@ it together, so furrows, roofs and roads below no longer pull the picture askew.
 picture stays on screen until the new one is complete on the graphics card, and the two change in one
 step. Dialogs that change the picture no longer darken the window.
 
+**Your system's font, your icon size.** Ocellux uses the system's own interface font: SF on macOS, Segoe UI
+on Windows, the font KDE or GTK names on Linux (on GNOME its default font, on Cinnamon, MATE and Xfce a common one). The right button on a toolbar icon opens a slider for the icons' size,
+from 50 to 150 per cent; it is kept for the next start.
+
+**Windows: for all users or only for you.** On an administrator's account the setup version asks for whom
+to install Ocellux (Windows asks for confirmation when it starts): only for you, into your own Programs
+folder, or for all users of the computer, into Program Files. A standard account installs only for itself,
+without administrator rights. An update keeps the choice it finds, and an older copy elsewhere is removed, so
+there is only one (a standard account cannot remove an installation for all users).
+
 **No console windows.** Programs Ocellux starts on Windows (Open with, Open in new window, e-mail, the
 default-apps settings) open without a console window.
 

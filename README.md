@@ -53,7 +53,7 @@ See the [0.24.5 release notes](docs/RELEASE_NOTES_0.24.5.md) for what is new.
 | Platform | Package | Notes |
 |---|---|---|
 | Linux x86-64 | Per-user setup, Debian package | glibc 2.43 or newer; OpenGL through EGL; X11 and Wayland |
-| Windows 11 x64 | Setup version (asks for the installation folder), portable version | No administrator rights needed; the downloads are not signed |
+| Windows 11 x64 | Setup version (for all users or only you, and the installation folder), portable version | A standard account installs only for itself, without administrator rights; the downloads are not signed |
 | macOS 27 or newer, Apple silicon | Universal setup | Signed ad hoc; the app also carries an Intel build for older Intel Macs (untested; the setup warns below macOS 27) |
 
 ## Contributors

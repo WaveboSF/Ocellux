@@ -12,7 +12,7 @@ offline. Your pictures and settings stay when you update or remove Ocellux.
 | System | x86-64 with glibc 2.43 or newer | Windows 11, x64 | macOS 27 or newer, Apple silicon (an Intel build is included, untested) |
 | Graphics | OpenGL through EGL (Mesa or the vendor driver) | OpenGL | OpenGL |
 | Setup | Python 3.11 or newer at `/usr/bin/python3`, and Tk, KDialog or Zenity (per-user setup only) | none | none |
-| Administrator rights | no (the Debian package: yes) | no | no for `~/Applications` |
+| Administrator rights | no (the Debian package: yes) | no (for all users: yes) | no for `~/Applications` |
 
 ## Linux
 
@@ -54,9 +54,12 @@ viewer for the picture types you tick.
 
 2. Run the setup version, **`Ocellux-0.24.5-Setup-x64.exe`**. The downloads are not signed, so Windows may show a SmartScreen
    warning; check the download, then choose **More info > Run anyway**.
-3. The setup asks for the installation folder (`%LOCALAPPDATA%\Programs\Ocellux` is offered, **Browse** to
-   choose another), offers a desktop icon, installs without administrator rights and can start Ocellux at
-   the end. Remove it through **Settings > Apps**.
+3. On an administrator's account Windows asks for confirmation (UAC) when the setup starts, and the setup
+   asks whether to install Ocellux for all users of the computer (`Program Files\Ocellux`) or only for you
+   (the default, `%LOCALAPPDATA%\Programs\Ocellux`). A standard account is not asked: it installs only for
+   itself, without administrator rights; if Ocellux is installed for all users, it can only update a copy of its
+   own, and without one the setup says an administrator is needed. **Browse** chooses another folder. The setup offers a desktop icon
+   and can start Ocellux at the end. An update keeps the choice it finds. Remove it through **Settings > Apps**.
 
 The portable version, **`Ocellux-0.24.5-portable-windows-x64.exe`**, is the program itself and runs without
 installing. Settings: `%APPDATA%\ocellux\settings.toml` for both. To make Ocellux the default viewer,
