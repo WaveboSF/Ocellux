@@ -1,0 +1,4 @@
+# Ocellux 0.24.5 binary distribution and public documentation.
+* text=auto
+*.md text eol=lf
+*.png binary

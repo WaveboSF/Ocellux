@@ -1,0 +1,90 @@
+# Installing Ocellux 0.24.5
+
+Download one package for your system from the
+[0.24.5 release](https://github.com/WaveboSF/Ocellux/releases/tag/v0.24.5), together with its `.sha256`
+file, or check all of them against `SHA256SUMS`. Every package contains the complete viewer and works
+offline. Your pictures and settings stay when you update or remove Ocellux.
+
+## Requirements
+
+| Requirement | Linux | Windows | macOS |
+|---|---|---|---|
+| System | x86-64 with glibc 2.43 or newer | Windows 11, x64 | macOS 27 or newer, Apple silicon (an Intel build is included, untested) |
+| Graphics | OpenGL through EGL (Mesa or the vendor driver) | OpenGL | OpenGL |
+| Setup | Python 3.11 or newer at `/usr/bin/python3`, and Tk, KDialog or Zenity (per-user setup only) | none | none |
+| Administrator rights | no (the Debian package: yes) | no | no for `~/Applications` |
+
+## Linux
+
+**Per-user setup (`Ocellux-0.24.5-Setup-amd64.run`).**
+
+1. Check the download:
+
+   ```sh
+   sha256sum -c Ocellux-0.24.5-Setup-amd64.run.sha256
+   ```
+
+2. Double-click the file. If downloading removed its executable permission, enable **Allow executing as
+   a program** in the file's properties first, or run `chmod +x Ocellux-0.24.5-Setup-amd64.run`.
+3. The setup shows the installation folder, initially `~/.local/opt/Ocellux`; type or browse to another
+   one if you like, then choose **Install**. It installs for your account only: the program, a menu
+   entry, the icons, `~/.local/bin/ocellux` and an icon on the desktop.
+4. Later, open **Ocellux-0.24.5 Setup** in the application menu to update, repair, move or uninstall it.
+   Only the files the setup wrote go; pictures, settings and other files in the folder stay.
+
+**Debian package (`Ocellux-0.24.5-amd64.deb`).** Install it with Discover or with
+
+```sh
+sudo apt install ./Ocellux-0.24.5-amd64.deb
+```
+
+It installs the program at `/usr/lib/ocellux` with a menu entry. The first start asks once whether to put
+an Ocellux icon on the desktop. Remove it with Discover or `sudo apt remove ocellux`.
+
+Settings: `~/.config/ocellux/settings.toml`. **Options > Set file associations** makes Ocellux the default
+viewer for the picture types you tick.
+
+## Windows 11
+
+1. Check the download in PowerShell and compare the result with the `.sha256` file:
+
+   ```powershell
+   certutil -hashfile Ocellux-0.24.5-Setup-x64.exe SHA256
+   ```
+
+2. Run **`Ocellux-0.24.5-Setup-x64.exe`**. The downloads are not signed, so Windows may show a SmartScreen
+   warning; check the download, then choose **More info > Run anyway**.
+3. The setup shows the installation folder at once (`%LOCALAPPDATA%\Programs\Ocellux`, **Browse** to
+   change it), offers a desktop icon, installs without administrator rights and can start Ocellux at the
+   end. Remove it through **Settings > Apps**.
+
+Alternatives: **`Ocellux-0.24.5-portable-windows-x64.exe`** is the program itself and runs without
+installing. **`Ocellux-0.24.5-Setup-x64.msi`** installs silently, without pages, into the same folder as
+the wizard. Settings: `%APPDATA%\ocellux\settings.toml` for all three. To make Ocellux the default viewer,
+use **Settings > Apps > Default apps** (Ocellux opens that page from **Options > Set file associations**).
+
+## macOS
+
+1. Check the download:
+
+   ```sh
+   shasum -a 256 -c Ocellux-0.24.5-macOS-universal-Setup.zip.sha256
+   ```
+
+2. Extract the ZIP and open **Ocellux Setup.app**. The app and its setup are signed ad hoc, not by an
+   identified developer: if macOS blocks it, follow Apple's
+   [instructions for opening an app from an unidentified developer](https://support.apple.com/guide/mac-help/mh40616/mac).
+3. The setup shows the copies installed in **Applications** and **~/Applications**. Choose one to update
+   or uninstall it, or choose a destination and click **Install**. Close Ocellux before changing an
+   installation.
+
+On a Mac older than macOS 27 the setup says so before installing; Ocellux may not start or work there.
+Settings: `~/Library/Application Support/ocellux/settings.toml`. **Options > Set file associations** makes
+Ocellux the default app for the types you tick (macOS 12 or later), as does **Get Info > Open with >
+Change All** in Finder.
+
+## First start
+
+The window opens with the picture you open, or with an empty area: use **File > Open** or drop a picture
+on the window. **Help > Keyboard Shortcuts** lists the keys and the mouse; **F1** shows every menu command.
+Press **P** for the settings; **Viewer > Language** switches between English and German.

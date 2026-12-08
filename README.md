@@ -1,0 +1,83 @@
+# Ocellux 0.24.5
+
+**A fast image viewer and image optimizer for Linux, macOS and Windows 11.** Browse a folder, page through
+its pictures, compare two side by side, straighten a horizon, adjust colours and sharpness, and save a
+copy. Written in Rust. The name comes from *ocellus*, Latin for “little eye”.
+
+**[Download Ocellux 0.24.5](https://github.com/WaveboSF/Ocellux/releases/tag/v0.24.5)**
+
+![Ocellux 0.24.5 on Linux showing a photo of a green parrot](docs/images/ocellux-0.24.5-linux.png)
+
+*Ocellux 0.24.5 on Linux — Coco, with the selection tools, the adjust bar and the filter bar above the picture.*
+
+| Platform | Download | Checksum |
+|---|---|---|
+| Linux x86-64, per user | [Setup (.run)](https://github.com/WaveboSF/Ocellux/releases/download/v0.24.5/Ocellux-0.24.5-Setup-amd64.run) | [SHA-256](https://github.com/WaveboSF/Ocellux/releases/download/v0.24.5/Ocellux-0.24.5-Setup-amd64.run.sha256) |
+| Linux x86-64, Debian/Ubuntu | [Package (.deb)](https://github.com/WaveboSF/Ocellux/releases/download/v0.24.5/Ocellux-0.24.5-amd64.deb) | [SHA-256](https://github.com/WaveboSF/Ocellux/releases/download/v0.24.5/Ocellux-0.24.5-amd64.deb.sha256) |
+| Windows 11, x64 | [Setup wizard](https://github.com/WaveboSF/Ocellux/releases/download/v0.24.5/Ocellux-0.24.5-Setup-x64.exe) | [SHA-256](https://github.com/WaveboSF/Ocellux/releases/download/v0.24.5/Ocellux-0.24.5-Setup-x64.exe.sha256) |
+| Windows 11, x64 | [Portable program](https://github.com/WaveboSF/Ocellux/releases/download/v0.24.5/Ocellux-0.24.5-portable-windows-x64.exe) | [SHA-256](https://github.com/WaveboSF/Ocellux/releases/download/v0.24.5/Ocellux-0.24.5-portable-windows-x64.exe.sha256) |
+| Windows 11, x64 | [MSI package](https://github.com/WaveboSF/Ocellux/releases/download/v0.24.5/Ocellux-0.24.5-Setup-x64.msi) | [SHA-256](https://github.com/WaveboSF/Ocellux/releases/download/v0.24.5/Ocellux-0.24.5-Setup-x64.msi.sha256) |
+| macOS 27, Apple silicon | [Universal setup (.zip)](https://github.com/WaveboSF/Ocellux/releases/download/v0.24.5/Ocellux-0.24.5-macOS-universal-Setup.zip) | [SHA-256](https://github.com/WaveboSF/Ocellux/releases/download/v0.24.5/Ocellux-0.24.5-macOS-universal-Setup.zip.sha256) |
+
+Every download contains the complete viewer and works offline; nothing else needs to be installed for
+viewing and editing. Read [installation and requirements](INSTALL.md) before downloading. The interface is
+in English and German and follows the system language.
+
+## What it does
+
+- **View.** One picture fills the window; page through the folder with Shift+wheel, the keys or the
+  **thumbnail strip** under the picture (**T**), or open the folder grid (**Shift+T**) with thumbnails up to 512 points. Zoom around the
+  pointer, full screen, slideshow and automatic viewing. Pictures up to 4 GiB decoded open from tiled
+  levels, so a large panorama shows within a second.
+- **Formats.** JPEG, PNG, GIF, BMP, TIFF, WebP, ICO, PNM, TGA, QOI, HDR and DDS. Camera RAW from Canon
+  (CR2, CR3 and C-RAW), Nikon (NEF), Sony (ARW) and DNG, Apple ProRAW and Samsung Expert RAW included:
+  the camera's preview at once, the full picture developed in the background when you zoom in.
+- **Compare.** **File > Compare images** shows a second picture beside the first, with the same zoom and
+  centre.
+- **Straighten.** **Horizon** levels a picture by its straight lines and the sky line, or turn it by hand
+  over a level grid.
+- **Adjust.** Brightness, contrast, saturation and skin tone in the adjust bar, denoise, noise, blur and
+  sharpen in the filter bar, colour corrections, auto adjust, and effects from emboss and oil paint to
+  tilt-shift and stained glass; every change can be undone.
+- **Select.** Rectangle, circle, polygon, and the **magic finger** that selects the connected area of
+  similar colour with one click (tolerance 1–99). Cut, copy or crop to exactly the selected area.
+- **Save and sort.** A copy in the format and quality you choose, never over a file unless you confirm it,
+  optionally with a **watermark**. Select several pictures in the strip or the grid and save them all at once, or move
+  or copy them into a new folder.
+- **Desktop.** Set a picture as wallpaper (KDE Plasma, GNOME, Windows, macOS), make Ocellux the default
+  viewer, open a picture in another program, move files to the trash, search a folder.
+
+See the [0.24.5 release notes](docs/RELEASE_NOTES_0.24.5.md) for what is new.
+
+## Platform support
+
+| Platform | Package | Notes |
+|---|---|---|
+| Linux x86-64 | Per-user setup, Debian package | glibc 2.43 or newer; OpenGL through EGL; X11 and Wayland |
+| Windows 11 x64 | Setup wizard, MSI, portable program | No administrator rights needed; the downloads are not signed |
+| macOS 27 or newer, Apple silicon | Universal setup | Signed ad hoc; the app also carries an Intel build for older Intel Macs (untested; the setup warns below macOS 27) |
+
+## Contributors
+
+Ocellux is built and maintained by [S.F. / WaveboSF](https://github.com/WaveboSF),
+with plenty of help from **Anthropic Claude** and [**OpenAI Codex**](https://github.com/codex).
+These advanced coding tools are part of the daily toolbox—from turning ideas
+into code to tracking down stubborn bugs, testing and writing the docs. The
+maintainer sets the direction, decides what ships—and occasionally says,
+“No, that’s not what I meant,” because a little eye sees a lot, just not
+always what was meant. 😉
+
+## Licences and acknowledgements
+
+Ocellux's own code is under the [MIT License](LICENSE). Parts by others keep their own licences. The
+[credits](LICENSES/CREDITS.md) name them, the ArtCraft sources first: code ported from
+[PhotoCraft](https://github.com/storytold/photocraft) and the
+[craft-libs](https://github.com/storytold/craft-libs) behind the camera reader, with their revisions.
+The watermark comes from the maintainer's own UpScape. The
+[third-party notices](LICENSES/) hold the full licence texts for each platform; every program carries
+them too, under **Help > Credits > Licence texts**. Warm thanks to the ArtCraft team and to everyone
+behind egui, image-rs and the other libraries Ocellux is built on.
+
+This repository distributes binary packages, user documentation and notices. Application source code
+is maintained privately. GitHub's automatically generated source archives contain this public
+documentation repository, not the Ocellux application source.
