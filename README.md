@@ -1,22 +1,22 @@
-# Ocellux 0.24.5
+# Ocellux 0.24.6
 
 **A fast image viewer and image optimizer for Linux, macOS and Windows 11.** Browse a folder, page through
 its pictures, compare two side by side, straighten a horizon, adjust colours and sharpness, and save a
 copy. Written in Rust. The name comes from *ocellus*, Latin for “little eye”.
 
-**[Download Ocellux 0.24.5](https://github.com/WaveboSF/Ocellux/releases/tag/v0.24.5)**
+**[Download Ocellux 0.24.6](https://github.com/WaveboSF/Ocellux/releases/tag/v0.24.6)**
 
-![Ocellux 0.24.5 on Linux showing a photo of a green parrot](docs/images/ocellux-0.24.5-linux.png)
+![Ocellux on Linux showing a photo of a green parrot](docs/images/ocellux-0.24.5-linux.png)
 
-*Ocellux 0.24.5 on Linux — Coco, with the selection tools, the adjust bar and the filter bar above the picture.*
+*Ocellux on Linux — Coco, with the selection tools, the adjust bar and the filter bar above the picture.*
 
 | Platform | Download | Checksum |
 |---|---|---|
-| Linux x86-64, per user | [Setup (.run)](https://github.com/WaveboSF/Ocellux/releases/download/v0.24.5/Ocellux-0.24.5-Setup-amd64.run) | [SHA-256](https://github.com/WaveboSF/Ocellux/releases/download/v0.24.5/Ocellux-0.24.5-Setup-amd64.run.sha256) |
-| Linux x86-64, Debian/Ubuntu | [Package (.deb)](https://github.com/WaveboSF/Ocellux/releases/download/v0.24.5/Ocellux-0.24.5-amd64.deb) | [SHA-256](https://github.com/WaveboSF/Ocellux/releases/download/v0.24.5/Ocellux-0.24.5-amd64.deb.sha256) |
-| Windows 11, x64 | [Setup version](https://github.com/WaveboSF/Ocellux/releases/download/v0.24.5/Ocellux-0.24.5-Setup-x64.exe) | [SHA-256](https://github.com/WaveboSF/Ocellux/releases/download/v0.24.5/Ocellux-0.24.5-Setup-x64.exe.sha256) |
-| Windows 11, x64 | [Portable version](https://github.com/WaveboSF/Ocellux/releases/download/v0.24.5/Ocellux-0.24.5-portable-windows-x64.exe) | [SHA-256](https://github.com/WaveboSF/Ocellux/releases/download/v0.24.5/Ocellux-0.24.5-portable-windows-x64.exe.sha256) |
-| macOS 27, Apple silicon | [Universal setup (.zip)](https://github.com/WaveboSF/Ocellux/releases/download/v0.24.5/Ocellux-0.24.5-macOS-universal-Setup.zip) | [SHA-256](https://github.com/WaveboSF/Ocellux/releases/download/v0.24.5/Ocellux-0.24.5-macOS-universal-Setup.zip.sha256) |
+| Linux x86-64, per user | [Setup (.run)](https://github.com/WaveboSF/Ocellux/releases/download/v0.24.6/Ocellux-0.24.6-Setup-amd64.run) | [SHA-256](https://github.com/WaveboSF/Ocellux/releases/download/v0.24.6/Ocellux-0.24.6-Setup-amd64.run.sha256) |
+| Linux x86-64, Debian/Ubuntu | [Package (.deb)](https://github.com/WaveboSF/Ocellux/releases/download/v0.24.6/Ocellux-0.24.6-amd64.deb) | [SHA-256](https://github.com/WaveboSF/Ocellux/releases/download/v0.24.6/Ocellux-0.24.6-amd64.deb.sha256) |
+| Windows 11, x64 | [Setup version](https://github.com/WaveboSF/Ocellux/releases/download/v0.24.6/Ocellux-0.24.6-Setup-x64.exe) | [SHA-256](https://github.com/WaveboSF/Ocellux/releases/download/v0.24.6/Ocellux-0.24.6-Setup-x64.exe.sha256) |
+| Windows 11, x64 | [Portable version](https://github.com/WaveboSF/Ocellux/releases/download/v0.24.6/Ocellux-0.24.6-portable-windows-x64.exe) | [SHA-256](https://github.com/WaveboSF/Ocellux/releases/download/v0.24.6/Ocellux-0.24.6-portable-windows-x64.exe.sha256) |
+| macOS 27, Apple silicon | [Universal setup (.zip)](https://github.com/WaveboSF/Ocellux/releases/download/v0.24.6/Ocellux-0.24.6-macOS-universal-Setup.zip) | [SHA-256](https://github.com/WaveboSF/Ocellux/releases/download/v0.24.6/Ocellux-0.24.6-macOS-universal-Setup.zip.sha256) |
 
 Every download contains the complete viewer and works offline; nothing else needs to be installed for
 viewing and editing. Read [installation and requirements](INSTALL.md) before downloading. The interface is
@@ -46,7 +46,7 @@ in English and German and follows the system language.
 - **Desktop.** Set a picture as wallpaper (KDE Plasma, GNOME, Windows, macOS), make Ocellux the default
   viewer, open a picture in another program, move files to the trash, search a folder.
 
-See the [0.24.5 release notes](docs/RELEASE_NOTES_0.24.5.md) for what is new.
+See the [0.24.6 release notes](docs/RELEASE_NOTES_0.24.6.md) for what is new.
 
 ## Platform support
 

@@ -1,6 +1,6 @@
 # Credits
 
-S.F. · 2026
+© 2026 S.F.
 WaveboSF at GitHub
 Ocellux's own code is licensed under the MIT License (see LICENSE).
 The program also contains work by others under their own licences, listed here; THIRD_PARTY_NOTICES.md holds their full texts.

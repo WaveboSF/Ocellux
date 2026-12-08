@@ -1,11 +1,20 @@
-# Ocellux 0.24.5
+# Ocellux 0.24.6
 
 The first public release of Ocellux, a fast image viewer and image optimizer for Linux, macOS and
 Windows 11. Downloads and checksums are on the
-[release page](https://github.com/WaveboSF/Ocellux/releases/tag/v0.24.5); see [INSTALL](../INSTALL.md)
+[release page](https://github.com/WaveboSF/Ocellux/releases/tag/v0.24.6); see [INSTALL](../INSTALL.md)
 for the requirements.
 
-## New in 0.24.5
+## New in 0.24.6
+
+**Ocellux installs itself on Linux.** The Linux download, `Ocellux-0.24.6-Setup-amd64.run`, is the program itself:
+double-clicked, it opens its own setup window, where you type or browse to the installation folder and choose a
+desktop icon. An installed Ocellux updates, repairs, moves or removes itself with **Options > Install or remove
+Ocellux**, or with **Install or remove Ocellux** in the right-button list of its menu entry; `ocellux --remove`,
+`ocellux --status` and `ocellux --install-to FOLDER` do it without a window. The setup needs no Python, Tk or KDialog
+any more; Browse… uses the desktop's file chooser, else Zenity, and the folder can always be typed.
+
+## Also new since the last builds
 
 **Thumbnail strip.** Under the picture a strip shows the previous and the next pictures, each with its
 file name, the shown one in the middle and marked; a click jumps to a picture. It is there from the first
@@ -75,9 +84,9 @@ default-apps settings) open without a console window.
 
 | Platform | Setup | Alternatives |
 |---|---|---|
-| Linux x86-64 | `Ocellux-0.24.5-Setup-amd64.run` (per user) | `Ocellux-0.24.5-amd64.deb` |
-| Windows 11 x64 | `Ocellux-0.24.5-Setup-x64.exe` (setup version, asks for the installation folder) | `Ocellux-0.24.5-portable-windows-x64.exe` (portable version) |
-| macOS 27, Apple silicon | `Ocellux-0.24.5-macOS-universal-Setup.zip` (also carries an untested Intel build) | |
+| Linux x86-64 | `Ocellux-0.24.6-Setup-amd64.run` (per user; the program itself, installs itself) | `Ocellux-0.24.6-amd64.deb` |
+| Windows 11 x64 | `Ocellux-0.24.6-Setup-x64.exe` (setup version, asks for the installation folder) | `Ocellux-0.24.6-portable-windows-x64.exe` (portable version) |
+| macOS 27, Apple silicon | `Ocellux-0.24.6-macOS-universal-Setup.zip` (also carries an untested Intel build) | |
 
 Each file has a `.sha256` beside it, and `SHA256SUMS` lists all five.
 
