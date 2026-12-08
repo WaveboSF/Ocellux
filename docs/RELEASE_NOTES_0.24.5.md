@@ -66,12 +66,12 @@ default-apps settings) open without a console window.
 | Platform | Setup | Alternatives |
 |---|---|---|
 | Linux x86-64 | `Ocellux-0.24.5-Setup-amd64.run` (per user) | `Ocellux-0.24.5-amd64.deb` |
-| Windows 11 x64 | `Ocellux-0.24.5-Setup-x64.exe` (setup wizard) | `Ocellux-0.24.5-portable-windows-x64.exe`, `Ocellux-0.24.5-Setup-x64.msi` |
+| Windows 11 x64 | `Ocellux-0.24.5-Setup-x64.exe` (setup version, asks for the installation folder) | `Ocellux-0.24.5-portable-windows-x64.exe` (portable version) |
 | macOS 27, Apple silicon | `Ocellux-0.24.5-macOS-universal-Setup.zip` (also carries an untested Intel build) | |
 
-Each file has a `.sha256` beside it, and `SHA256SUMS` lists all six.
+Each file has a `.sha256` beside it, and `SHA256SUMS` lists all five.
 
 Before this release the program was called Ocellus and was not published. Each setup replaces an Ocellus installed
-the same way (the Windows wizard also removes an Ocellus MSI, the Debian package replaces the `ocellus` package, the Mac
+the same way (the Windows setup version also removes an Ocellus MSI, the Debian package replaces the `ocellus` package, the Mac
 setup puts Ocellux.app beside Ocellus.app and removes that), and Ocellux copies Ocellus's settings at its first start.
 On macOS and Windows make Ocellux the default viewer again under **Options > Set file associations**.

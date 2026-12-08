@@ -14,9 +14,8 @@ copy. Written in Rust. The name comes from *ocellus*, Latin for “little eye”
 |---|---|---|
 | Linux x86-64, per user | [Setup (.run)](https://github.com/WaveboSF/Ocellux/releases/download/v0.24.5/Ocellux-0.24.5-Setup-amd64.run) | [SHA-256](https://github.com/WaveboSF/Ocellux/releases/download/v0.24.5/Ocellux-0.24.5-Setup-amd64.run.sha256) |
 | Linux x86-64, Debian/Ubuntu | [Package (.deb)](https://github.com/WaveboSF/Ocellux/releases/download/v0.24.5/Ocellux-0.24.5-amd64.deb) | [SHA-256](https://github.com/WaveboSF/Ocellux/releases/download/v0.24.5/Ocellux-0.24.5-amd64.deb.sha256) |
-| Windows 11, x64 | [Setup wizard](https://github.com/WaveboSF/Ocellux/releases/download/v0.24.5/Ocellux-0.24.5-Setup-x64.exe) | [SHA-256](https://github.com/WaveboSF/Ocellux/releases/download/v0.24.5/Ocellux-0.24.5-Setup-x64.exe.sha256) |
-| Windows 11, x64 | [Portable program](https://github.com/WaveboSF/Ocellux/releases/download/v0.24.5/Ocellux-0.24.5-portable-windows-x64.exe) | [SHA-256](https://github.com/WaveboSF/Ocellux/releases/download/v0.24.5/Ocellux-0.24.5-portable-windows-x64.exe.sha256) |
-| Windows 11, x64 | [MSI package](https://github.com/WaveboSF/Ocellux/releases/download/v0.24.5/Ocellux-0.24.5-Setup-x64.msi) | [SHA-256](https://github.com/WaveboSF/Ocellux/releases/download/v0.24.5/Ocellux-0.24.5-Setup-x64.msi.sha256) |
+| Windows 11, x64 | [Setup version](https://github.com/WaveboSF/Ocellux/releases/download/v0.24.5/Ocellux-0.24.5-Setup-x64.exe) | [SHA-256](https://github.com/WaveboSF/Ocellux/releases/download/v0.24.5/Ocellux-0.24.5-Setup-x64.exe.sha256) |
+| Windows 11, x64 | [Portable version](https://github.com/WaveboSF/Ocellux/releases/download/v0.24.5/Ocellux-0.24.5-portable-windows-x64.exe) | [SHA-256](https://github.com/WaveboSF/Ocellux/releases/download/v0.24.5/Ocellux-0.24.5-portable-windows-x64.exe.sha256) |
 | macOS 27, Apple silicon | [Universal setup (.zip)](https://github.com/WaveboSF/Ocellux/releases/download/v0.24.5/Ocellux-0.24.5-macOS-universal-Setup.zip) | [SHA-256](https://github.com/WaveboSF/Ocellux/releases/download/v0.24.5/Ocellux-0.24.5-macOS-universal-Setup.zip.sha256) |
 
 Every download contains the complete viewer and works offline; nothing else needs to be installed for
@@ -54,7 +53,7 @@ See the [0.24.5 release notes](docs/RELEASE_NOTES_0.24.5.md) for what is new.
 | Platform | Package | Notes |
 |---|---|---|
 | Linux x86-64 | Per-user setup, Debian package | glibc 2.43 or newer; OpenGL through EGL; X11 and Wayland |
-| Windows 11 x64 | Setup wizard, MSI, portable program | No administrator rights needed; the downloads are not signed |
+| Windows 11 x64 | Setup version (asks for the installation folder), portable version | No administrator rights needed; the downloads are not signed |
 | macOS 27 or newer, Apple silicon | Universal setup | Signed ad hoc; the app also carries an Intel build for older Intel Macs (untested; the setup warns below macOS 27) |
 
 ## Contributors

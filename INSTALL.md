@@ -52,15 +52,14 @@ viewer for the picture types you tick.
    certutil -hashfile Ocellux-0.24.5-Setup-x64.exe SHA256
    ```
 
-2. Run **`Ocellux-0.24.5-Setup-x64.exe`**. The downloads are not signed, so Windows may show a SmartScreen
+2. Run the setup version, **`Ocellux-0.24.5-Setup-x64.exe`**. The downloads are not signed, so Windows may show a SmartScreen
    warning; check the download, then choose **More info > Run anyway**.
-3. The setup shows the installation folder at once (`%LOCALAPPDATA%\Programs\Ocellux`, **Browse** to
-   change it), offers a desktop icon, installs without administrator rights and can start Ocellux at the
-   end. Remove it through **Settings > Apps**.
+3. The setup asks for the installation folder (`%LOCALAPPDATA%\Programs\Ocellux` is offered, **Browse** to
+   choose another), offers a desktop icon, installs without administrator rights and can start Ocellux at
+   the end. Remove it through **Settings > Apps**.
 
-Alternatives: **`Ocellux-0.24.5-portable-windows-x64.exe`** is the program itself and runs without
-installing. **`Ocellux-0.24.5-Setup-x64.msi`** installs silently, without pages, into the same folder as
-the wizard. Settings: `%APPDATA%\ocellux\settings.toml` for all three. To make Ocellux the default viewer,
+The portable version, **`Ocellux-0.24.5-portable-windows-x64.exe`**, is the program itself and runs without
+installing. Settings: `%APPDATA%\ocellux\settings.toml` for both. To make Ocellux the default viewer,
 use **Settings > Apps > Default apps** (Ocellux opens that page from **Options > Set file associations**).
 
 ## macOS
