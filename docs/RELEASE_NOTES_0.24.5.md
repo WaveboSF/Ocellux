@@ -10,7 +10,8 @@ for the requirements.
 **Thumbnail strip.** Under the picture a strip shows the previous and the next pictures, each with its
 file name, the shown one in the middle and marked; a click jumps to a picture. It is there from the first
 start, its thumbnails never smaller than 128 × 128 points. With the pointer at its left or right end it
-scrolls on, the faster the nearer the edge, and a light triangle shows it; how close to the end that
+scrolls on, the faster the nearer the edge, and a light triangle shows it; the mouse wheel over it scrolls it too, one
+picture a notch, as fast as you turn the wheel; how close to the end that
 starts and how fast it scrolls is set in **Settings > Files**. A thin bar at its bottom shows where you
 are in the folder and can be dragged. Drag the strip's upper edge to make it larger; the height comes back
 at the next start. **T** shows and hides it (**View > Thumbnail strip**); the folder grid is **Shift+T**.
