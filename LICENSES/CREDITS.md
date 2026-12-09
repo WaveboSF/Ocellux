@@ -22,6 +22,19 @@ From revision 42cbf8ed521659deadf5d090be1147ba671ba9a4:
 - crates/engine-core/src/filters.rs, taken into crates/core/src/filters.rs: the settings of the one-click Blur, Sharpen and Sharpen More, which set the scale of the filter bar's Blur/Sharp.
 [PhotoCraft](https://github.com/storytold/photocraft)
 
+### Printing: PhotoCraft, craft-libs, LightCraft
+Copyright (c) 2026 ArtCraft Team and the PhotoCraft contributors; Copyright (c) 2026 ArtCraft Team and the craft-libs contributors; Copyright (c) 2026 ArtCraft Team and the PdfCraft contributors; Copyright (c) 2026 ArtCraft Team and the LightCraft contributors. MIT OR Apache-2.0, used under MIT.
+File > Print... and its Save as PDF (0.24.7) are adapted from them:
+- PhotoCraft crates/engine-core/src/cmd/print_cmds.rs, revision 8aabe217, ported into crates/core/src/print/mod.rs and pdf.rs: the paper list, the page layout (fit, scale, centre, position) and the one-page PDF; its turned_settings, extended to paper, sides and colour, into crates/app/src/print_windows.rs; the print window's layout (crates/ui-egui/src/dialogs/file_ui/print.rs), rebuilt in crates/app/src/print_dialog.rs.
+- craft-libs crates/print/src/lib.rs (craft-print, extracted from PdfCraft crates/print/src/spool.rs, revision 33c14e07), revision 8a50c7b, ported into crates/core/src/print/cups.rs: the CUPS printer list and print job on Linux and macOS.
+- craft-winprint-gdi (storytold/winprint.rs crates/gdi, revision 64e7afd4, derived from a PhotoCraft printing proposal, #3013), compiled in unchanged on Windows from crates/winprint-gdi: the printers, the driver settings and the drawing of the picture with the printer driver.
+- LightCraft crates/engine/src/print/layout.rs, revision 433c2bc: the 8 × 10 in paper.
+[PhotoCraft](https://github.com/storytold/photocraft)
+[craft-libs](https://github.com/storytold/craft-libs)
+[PdfCraft](https://github.com/storytold/pdfcraft)
+[winprint.rs](https://github.com/storytold/winprint.rs)
+[LightCraft](https://github.com/storytold/lightcraft)
+
 ### craft-libs: libraries in the camera plugin
 Copyright (c) 2026 ArtCraft Team and the craft-libs contributors. MIT OR Apache-2.0, used under MIT.
 The camera plugin built into Ocellux (camera-preview.wasm) reads camera RAW pictures with craft-raw (CR2, CR3, NEF, ARW, DNG, JPEG XL), craft-tiff and craft-metadata, all from craft-libs revision d777a8de4191215c61303102c626069be3439afc. Where their code comes from, as craft-libs records it:

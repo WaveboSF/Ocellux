@@ -1,10 +1,10 @@
-# Ocellux 0.24.6
+# Ocellux 0.24.7
 
 **A fast image viewer and image optimizer for Linux, macOS and Windows 11.** Browse a folder, page through
 its pictures, compare two side by side, straighten a horizon, adjust colours and sharpness, and save a
 copy. Written in Rust. The name comes from *ocellus*, Latin for “little eye”.
 
-**[Download Ocellux 0.24.6](https://github.com/WaveboSF/Ocellux/releases/tag/v0.24.6)**
+**[Download Ocellux 0.24.7](https://github.com/WaveboSF/Ocellux/releases/tag/v0.24.7)**
 
 ![Ocellux on Linux showing a photo of a green parrot](docs/images/ocellux-0.24.5-linux.png)
 
@@ -12,11 +12,11 @@ copy. Written in Rust. The name comes from *ocellus*, Latin for “little eye”
 
 | Platform | Download | Checksum |
 |---|---|---|
-| Linux x86-64, per user | [Setup (.run)](https://github.com/WaveboSF/Ocellux/releases/download/v0.24.6/Ocellux-0.24.6-Setup-amd64.run) | [SHA-256](https://github.com/WaveboSF/Ocellux/releases/download/v0.24.6/Ocellux-0.24.6-Setup-amd64.run.sha256) |
-| Linux x86-64, Debian/Ubuntu | [Package (.deb)](https://github.com/WaveboSF/Ocellux/releases/download/v0.24.6/Ocellux-0.24.6-amd64.deb) | [SHA-256](https://github.com/WaveboSF/Ocellux/releases/download/v0.24.6/Ocellux-0.24.6-amd64.deb.sha256) |
-| Windows 11, x64 | [Setup version](https://github.com/WaveboSF/Ocellux/releases/download/v0.24.6/Ocellux-0.24.6-Setup-x64.exe) | [SHA-256](https://github.com/WaveboSF/Ocellux/releases/download/v0.24.6/Ocellux-0.24.6-Setup-x64.exe.sha256) |
-| Windows 11, x64 | [Portable version](https://github.com/WaveboSF/Ocellux/releases/download/v0.24.6/Ocellux-0.24.6-portable-windows-x64.exe) | [SHA-256](https://github.com/WaveboSF/Ocellux/releases/download/v0.24.6/Ocellux-0.24.6-portable-windows-x64.exe.sha256) |
-| macOS 27, Apple silicon | [Universal setup (.zip)](https://github.com/WaveboSF/Ocellux/releases/download/v0.24.6/Ocellux-0.24.6-macOS-universal-Setup.zip) | [SHA-256](https://github.com/WaveboSF/Ocellux/releases/download/v0.24.6/Ocellux-0.24.6-macOS-universal-Setup.zip.sha256) |
+| Linux x86-64, per user | [Setup (.run)](https://github.com/WaveboSF/Ocellux/releases/download/v0.24.7/Ocellux-0.24.7-Setup-amd64.run) | [SHA-256](https://github.com/WaveboSF/Ocellux/releases/download/v0.24.7/Ocellux-0.24.7-Setup-amd64.run.sha256) |
+| Linux x86-64, Debian/Ubuntu | [Package (.deb)](https://github.com/WaveboSF/Ocellux/releases/download/v0.24.7/Ocellux-0.24.7-amd64.deb) | [SHA-256](https://github.com/WaveboSF/Ocellux/releases/download/v0.24.7/Ocellux-0.24.7-amd64.deb.sha256) |
+| Windows 11, x64 | [Setup version](https://github.com/WaveboSF/Ocellux/releases/download/v0.24.7/Ocellux-0.24.7-Setup-x64.exe) | [SHA-256](https://github.com/WaveboSF/Ocellux/releases/download/v0.24.7/Ocellux-0.24.7-Setup-x64.exe.sha256) |
+| Windows 11, x64 | [Portable version](https://github.com/WaveboSF/Ocellux/releases/download/v0.24.7/Ocellux-0.24.7-portable-windows-x64.exe) | [SHA-256](https://github.com/WaveboSF/Ocellux/releases/download/v0.24.7/Ocellux-0.24.7-portable-windows-x64.exe.sha256) |
+| macOS 27, Apple silicon | [Universal setup (.zip)](https://github.com/WaveboSF/Ocellux/releases/download/v0.24.7/Ocellux-0.24.7-macOS-universal-Setup.zip) | [SHA-256](https://github.com/WaveboSF/Ocellux/releases/download/v0.24.7/Ocellux-0.24.7-macOS-universal-Setup.zip.sha256) |
 
 Every download contains the complete viewer and works offline; nothing else needs to be installed for
 viewing and editing. Read [installation and requirements](INSTALL.md) before downloading. The interface is
@@ -40,13 +40,16 @@ in English and German and follows the system language.
   tilt-shift and stained glass; every change can be undone.
 - **Select.** Rectangle, circle, polygon, and the **magic finger** that selects the connected area of
   similar colour with one click (tolerance 1–99). Cut, copy or crop to exactly the selected area.
+- **Print.** **File > Print...** shows the page with the picture on it: printer, copies, grayscale, paper (A4 to A6,
+  photo sizes, US sizes or your own), orientation, fit to the page or a scale at a resolution, centred or placed;
+  **Only the selection** prints just the selection. **Save as PDF…** writes the same page as a PDF.
 - **Save and sort.** A copy in the format and quality you choose, never over a file unless you confirm it,
   optionally with a **watermark**. Select several pictures in the strip or the grid and save them all at once, or move
   or copy them into a new folder.
 - **Desktop.** Set a picture as wallpaper (KDE Plasma, GNOME, Windows, macOS), make Ocellux the default
   viewer, open a picture in another program, move files to the trash, search a folder.
 
-See the [0.24.6 release notes](docs/RELEASE_NOTES_0.24.6.md) for what is new.
+See the [0.24.7 release notes](docs/RELEASE_NOTES_0.24.7.md) for what is new.
 
 ## Platform support
 
