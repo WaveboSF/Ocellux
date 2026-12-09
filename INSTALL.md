@@ -1,7 +1,7 @@
-# Installing Ocellux 0.24.8
+# Installing Ocellux 0.24.9
 
 Download one package for your system from the
-[0.24.8 release](https://github.com/WaveboSF/Ocellux/releases/tag/v0.24.8), together with its `.sha256`
+[0.24.9 release](https://github.com/WaveboSF/Ocellux/releases/tag/v0.24.9), together with its `.sha256`
 file, or check all of them against `SHA256SUMS`. Every package contains the complete viewer and works
 offline. Your pictures and settings stay when you update or remove Ocellux.
 
@@ -17,16 +17,16 @@ offline. Your pictures and settings stay when you update or remove Ocellux.
 
 ## Linux
 
-**Per-user setup (`Ocellux-0.24.8-Setup-amd64.run`).**
+**Per-user setup (`Ocellux-0.24.9-Setup-amd64.run`).**
 
 1. Check the download:
 
    ```sh
-   sha256sum -c Ocellux-0.24.8-Setup-amd64.run.sha256
+   sha256sum -c Ocellux-0.24.9-Setup-amd64.run.sha256
    ```
 
 2. Double-click the file. If downloading removed its executable permission, enable **Allow executing as
-   a program** in the file's properties first, or run `chmod +x Ocellux-0.24.8-Setup-amd64.run`.
+   a program** in the file's properties first, or run `chmod +x Ocellux-0.24.9-Setup-amd64.run`.
    The file is Ocellux itself: started under this name it opens its setup window.
 3. The setup shows the installation folder, initially `~/.local/opt/Ocellux`; type or browse to another
    one if you like, choose whether to put an icon on the desktop, then choose **Install**. It installs for
@@ -36,10 +36,10 @@ offline. Your pictures and settings stay when you update or remove Ocellux.
    pictures, settings and other files in the folder stay. Without a window: `ocellux --remove`,
    `ocellux --status`, `ocellux --install-to FOLDER`.
 
-**Debian package (`Ocellux-0.24.8-amd64.deb`).** Install it with Discover or with
+**Debian package (`Ocellux-0.24.9-amd64.deb`).** Install it with Discover or with
 
 ```sh
-sudo apt install ./Ocellux-0.24.8-amd64.deb
+sudo apt install ./Ocellux-0.24.9-amd64.deb
 ```
 
 It installs the program at `/usr/lib/ocellux` with a menu entry. The first start asks once whether to put
@@ -53,10 +53,10 @@ viewer for the picture types you tick.
 1. Check the download in PowerShell and compare the result with the `.sha256` file:
 
    ```powershell
-   certutil -hashfile Ocellux-0.24.8-Setup-x64.exe SHA256
+   certutil -hashfile Ocellux-0.24.9-Setup-x64.exe SHA256
    ```
 
-2. Run the setup version, **`Ocellux-0.24.8-Setup-x64.exe`**. The downloads are not signed, so Windows may show a SmartScreen
+2. Run the setup version, **`Ocellux-0.24.9-Setup-x64.exe`**. The downloads are not signed, so Windows may show a SmartScreen
    warning; check the download, then choose **More info > Run anyway**.
 3. On an administrator's account Windows asks for confirmation (UAC) when the setup starts, and the setup
    asks whether to install Ocellux for all users of the computer (`Program Files\Ocellux`) or only for you
@@ -65,7 +65,7 @@ viewer for the picture types you tick.
    own, and without one the setup says an administrator is needed. **Browse** chooses another folder. The setup offers a desktop icon
    and can start Ocellux at the end. An update keeps the choice it finds. Remove it through **Settings > Apps**.
 
-The portable version, **`Ocellux-0.24.8-portable-windows-x64.exe`**, is the program itself and runs without
+The portable version, **`Ocellux-0.24.9-portable-windows-x64.exe`**, is the program itself and runs without
 installing. Settings: `%APPDATA%\ocellux\settings.toml` for both. To make Ocellux the default viewer,
 use **Settings > Apps > Default apps** (Ocellux opens that page from **Options > Set file associations**).
 
@@ -74,7 +74,7 @@ use **Settings > Apps > Default apps** (Ocellux opens that page from **Options >
 1. Check the download:
 
    ```sh
-   shasum -a 256 -c Ocellux-0.24.8-macOS-universal-Setup.zip.sha256
+   shasum -a 256 -c Ocellux-0.24.9-macOS-universal-Setup.zip.sha256
    ```
 
 2. Extract the ZIP and open **Ocellux Setup.app**. The app and its setup are signed ad hoc, not by an
@@ -89,8 +89,19 @@ Settings: `~/Library/Application Support/ocellux/settings.toml`. **Options > Set
 Ocellux the default app for the types you tick (macOS 12 or later), as does **Get Info > Open with >
 Change All** in Finder.
 
+## Default viewer
+
+Every setup asks whether Ocellux should open your pictures: for all the formats it reads, for the ones you choose,
+or not at all. **Options > Set file associations** changes the choice later, and removing Ocellux gives the
+formats back to the programs that had them before. On Windows the setup registers Ocellux, and Windows has you
+confirm it once on its **Default apps** page, which Ocellux opens.
+
 ## First start
 
 The window opens with the picture you open, or with an empty area: use **File > Open** or drop a picture
 on the window. **Help > Keyboard Shortcuts** lists the keys and the mouse; **F1** shows every menu command.
 Press **P** for the settings; **Viewer > Language** switches between English and German.
+
+**Image > Enlarge with UpScape (AI)...** needs [UpScape](https://github.com/WaveboSF/UpScape), a separate program:
+on Linux and Windows 1.08 or later, on macOS 1.09 or later. Ocellux finds an installed UpScape by itself, or asks
+where it is.
