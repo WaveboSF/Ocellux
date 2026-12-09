@@ -1,10 +1,10 @@
-# Ocellux 0.24.7
+# Ocellux 0.24.8
 
 **A fast image viewer and image optimizer for Linux, macOS and Windows 11.** Browse a folder, page through
 its pictures, compare two side by side, straighten a horizon, adjust colours and sharpness, and save a
 copy. Written in Rust. The name comes from *ocellus*, Latin for “little eye”.
 
-**[Download Ocellux 0.24.7](https://github.com/WaveboSF/Ocellux/releases/tag/v0.24.7)**
+**[Download Ocellux 0.24.8](https://github.com/WaveboSF/Ocellux/releases/tag/v0.24.8)**
 
 ![Ocellux on Linux showing a photo of a green parrot](docs/images/ocellux-0.24.5-linux.png)
 
@@ -12,11 +12,11 @@ copy. Written in Rust. The name comes from *ocellus*, Latin for “little eye”
 
 | Platform | Download | Checksum |
 |---|---|---|
-| Linux x86-64, per user | [Setup (.run)](https://github.com/WaveboSF/Ocellux/releases/download/v0.24.7/Ocellux-0.24.7-Setup-amd64.run) | [SHA-256](https://github.com/WaveboSF/Ocellux/releases/download/v0.24.7/Ocellux-0.24.7-Setup-amd64.run.sha256) |
-| Linux x86-64, Debian/Ubuntu | [Package (.deb)](https://github.com/WaveboSF/Ocellux/releases/download/v0.24.7/Ocellux-0.24.7-amd64.deb) | [SHA-256](https://github.com/WaveboSF/Ocellux/releases/download/v0.24.7/Ocellux-0.24.7-amd64.deb.sha256) |
-| Windows 11, x64 | [Setup version](https://github.com/WaveboSF/Ocellux/releases/download/v0.24.7/Ocellux-0.24.7-Setup-x64.exe) | [SHA-256](https://github.com/WaveboSF/Ocellux/releases/download/v0.24.7/Ocellux-0.24.7-Setup-x64.exe.sha256) |
-| Windows 11, x64 | [Portable version](https://github.com/WaveboSF/Ocellux/releases/download/v0.24.7/Ocellux-0.24.7-portable-windows-x64.exe) | [SHA-256](https://github.com/WaveboSF/Ocellux/releases/download/v0.24.7/Ocellux-0.24.7-portable-windows-x64.exe.sha256) |
-| macOS 27, Apple silicon | [Universal setup (.zip)](https://github.com/WaveboSF/Ocellux/releases/download/v0.24.7/Ocellux-0.24.7-macOS-universal-Setup.zip) | [SHA-256](https://github.com/WaveboSF/Ocellux/releases/download/v0.24.7/Ocellux-0.24.7-macOS-universal-Setup.zip.sha256) |
+| Linux x86-64, per user | [Setup (.run)](https://github.com/WaveboSF/Ocellux/releases/download/v0.24.8/Ocellux-0.24.8-Setup-amd64.run) | [SHA-256](https://github.com/WaveboSF/Ocellux/releases/download/v0.24.8/Ocellux-0.24.8-Setup-amd64.run.sha256) |
+| Linux x86-64, Debian/Ubuntu | [Package (.deb)](https://github.com/WaveboSF/Ocellux/releases/download/v0.24.8/Ocellux-0.24.8-amd64.deb) | [SHA-256](https://github.com/WaveboSF/Ocellux/releases/download/v0.24.8/Ocellux-0.24.8-amd64.deb.sha256) |
+| Windows 11, x64 | [Setup version](https://github.com/WaveboSF/Ocellux/releases/download/v0.24.8/Ocellux-0.24.8-Setup-x64.exe) | [SHA-256](https://github.com/WaveboSF/Ocellux/releases/download/v0.24.8/Ocellux-0.24.8-Setup-x64.exe.sha256) |
+| Windows 11, x64 | [Portable version](https://github.com/WaveboSF/Ocellux/releases/download/v0.24.8/Ocellux-0.24.8-portable-windows-x64.exe) | [SHA-256](https://github.com/WaveboSF/Ocellux/releases/download/v0.24.8/Ocellux-0.24.8-portable-windows-x64.exe.sha256) |
+| macOS 27, Apple silicon | [Universal setup (.zip)](https://github.com/WaveboSF/Ocellux/releases/download/v0.24.8/Ocellux-0.24.8-macOS-universal-Setup.zip) | [SHA-256](https://github.com/WaveboSF/Ocellux/releases/download/v0.24.8/Ocellux-0.24.8-macOS-universal-Setup.zip.sha256) |
 
 Every download contains the complete viewer and works offline; nothing else needs to be installed for
 viewing and editing. Read [installation and requirements](INSTALL.md) before downloading. The interface is
@@ -49,7 +49,7 @@ in English and German and follows the system language.
 - **Desktop.** Set a picture as wallpaper (KDE Plasma, GNOME, Windows, macOS), make Ocellux the default
   viewer, open a picture in another program, move files to the trash, search a folder.
 
-See the [0.24.7 release notes](docs/RELEASE_NOTES_0.24.7.md) for what is new.
+See the [0.24.8 release notes](docs/RELEASE_NOTES_0.24.8.md) for what is new.
 
 ## Platform support
 
