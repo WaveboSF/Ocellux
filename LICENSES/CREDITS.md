@@ -4,6 +4,11 @@
 WaveboSF at GitHub
 Ocellux's own code is licensed under the MIT License (see LICENSE).
 The program also contains work by others under their own licences, listed here; THIRD_PARTY_NOTICES.md holds their full texts.
+This product includes DNG technology under license by Adobe.
+The Graphics Interchange Format(c) is the Copyright property of CompuServe Incorporated. GIF(sm) is a Service Mark property of CompuServe Incorporated.
+GIF pictures are written with Anthony Dekker's NeuQuant colour quantization (color_quant; Copyright (c) 1994 Anthony Dekker).
+
+Format limits. These formats are limited in this build for patent and licence reasons. Canon CR3, Sony ARW in the Compressed RAW 2 format and DNG files compressed with JPEG XL are shown through the picture the camera embeds in the file; Ocellux does not develop their sensor data (some Sony cameras embed only a small picture, about 1616 x 1080). WebP and QOI pictures open, but Ocellux does not save as WebP or QOI.
 
 ## ArtCraft sources
 
@@ -37,12 +42,12 @@ File > Print... and its Save as PDF (0.24.7) are adapted from them:
 
 ### craft-libs: libraries in the camera plugin
 Copyright (c) 2026 ArtCraft Team and the craft-libs contributors. MIT OR Apache-2.0, used under MIT.
-The camera plugin built into Ocellux (camera-preview.wasm) reads camera RAW pictures with craft-raw (CR2, CR3, NEF, ARW, DNG, JPEG XL), craft-tiff and craft-metadata, all from craft-libs revision d777a8de4191215c61303102c626069be3439afc. Where their code comes from, as craft-libs records it:
+The camera plugin built into Ocellux (camera-preview.wasm) reads camera RAW pictures with craft-raw (CR2, CR3, NEF, ARW, DNG), craft-tiff and craft-metadata, all from craft-libs revision d777a8de4191215c61303102c626069be3439afc. craft-raw is vendored in camera-plugin/vendor/craft-raw with one change: its CRX (Canon CR3) and ARW6 (Sony Compressed RAW 2) decoders sit behind features of their own. The plugin in Ocellux leaves them out, and JPEG XL too: it shows the camera's own picture for those files (camera-plugin/README.md, vendor/craft-raw/VENDORED.md). Where their code comes from, as craft-libs records it:
 - craft-raw: moved from LightCraft crates/raw, revision 5ff567a4a2e067bef1b6bce152c11e7f727ccbaf; its lossless ORF decoder from LightCraft #3964, revision 225282d856868c4cb9063c72dd331c5bbcdadd1e (Copyright (c) 2026 ArtCraft Team and the LightCraft contributors).
 - craft-raw: the DNG and Hasselblad rules from PhotoCraft crates/raw (dng.rs, hasselblad.rs), revision c1b22bdaae2a1359ba3d164eca4d4b0c7378b547.
 - craft-raw: the CinemaDNG frame tags and time code from FilmCraft crates/dng, revision 4bec22bd03bd1d995c9cf72e02a284f96d3d72cd (Copyright (c) 2026 ArtCraft Team and the FilmCraft contributors).
 - craft-tiff from LightCraft's lightcraft-tiff, craft-metadata from LightCraft's lightcraft-meta.
-The plugin module carries these notices itself (camera-plugin/dist/NOTICES.txt), and THIRD_PARTY_NOTICES.md repeats them.
+The plugin module carries these notices itself (camera-plugin/dist/NOTICES.txt), and THIRD_PARTY_NOTICES.md repeats them; they include Google's brotli (MIT, ported into brotli-decompressor).
 [craft-libs](https://github.com/storytold/craft-libs)
 [LightCraft](https://github.com/storytold/lightcraft)
 [FilmCraft](https://github.com/storytold/filmcraft)
@@ -63,13 +68,14 @@ The language and standard library. MIT OR Apache-2.0.
 
 ### egui and eframe
 Emil Ernerfeldt and the egui contributors built the toolkit behind the window, menus and controls (MIT OR Apache-2.0). Window handling uses winit and glutin (Apache-2.0), OpenGL glow (MIT OR Apache-2.0 OR Zlib).
+Its default fonts are used from a copy whose egui-icons font holds no glyph: the five brand logos of unclear origin are left out (vendor/epaint_default_fonts/VENDORED.md). Its accessibility layer AccessKit (MIT OR Apache-2.0) is derived from Chromium's accessibility abstraction: Copyright The Chromium Authors, BSD-3-Clause (the text is in THIRD_PARTY_NOTICES.md).
 [egui](https://github.com/emilk/egui)
 [winit](https://github.com/rust-windowing/winit)
 [glutin](https://github.com/rust-windowing/glutin)
 [glow](https://github.com/grovesNL/glow)
 
 ### image
-The image-rs contributors provide the decoders and encoders used to open and save pictures (MIT OR Apache-2.0, tiff MIT). Its colour management uses moxcms and pxfm (BSD-3-Clause OR Apache-2.0).
+The image-rs contributors provide the decoders and encoders used to open and save pictures (MIT OR Apache-2.0, tiff MIT). WebP is read with image-webp, used from a copy whose encoder is left out (vendor/image-webp/VENDORED.md). Its colour management uses moxcms and pxfm (BSD-3-Clause OR Apache-2.0).
 [image-rs](https://github.com/image-rs/image)
 
 ### rfd

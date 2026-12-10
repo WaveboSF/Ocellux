@@ -1,10 +1,10 @@
-# Ocellux 0.24.9
+# Ocellux 0.25
 
 **A fast image viewer and image optimizer for Linux, macOS and Windows 11.** Browse a folder, page through
 its pictures, compare two side by side, straighten a horizon, adjust colours and sharpness, and save a
 copy. Written in Rust. The name comes from *ocellus*, Latin for “little eye”.
 
-**[Download Ocellux 0.24.9](https://github.com/WaveboSF/Ocellux/releases/tag/v0.24.9)**
+**[Download Ocellux 0.25](https://github.com/WaveboSF/Ocellux/releases/tag/v0.25)**
 
 ![Ocellux on Linux showing a photo of a green parrot](docs/images/ocellux-0.24.5-linux.png)
 
@@ -12,11 +12,11 @@ copy. Written in Rust. The name comes from *ocellus*, Latin for “little eye”
 
 | Platform | Download | Checksum |
 |---|---|---|
-| Linux x86-64, per user | [Setup (.run)](https://github.com/WaveboSF/Ocellux/releases/download/v0.24.9/Ocellux-0.24.9-Setup-amd64.run) | [SHA-256](https://github.com/WaveboSF/Ocellux/releases/download/v0.24.9/Ocellux-0.24.9-Setup-amd64.run.sha256) |
-| Linux x86-64, Debian/Ubuntu | [Package (.deb)](https://github.com/WaveboSF/Ocellux/releases/download/v0.24.9/Ocellux-0.24.9-amd64.deb) | [SHA-256](https://github.com/WaveboSF/Ocellux/releases/download/v0.24.9/Ocellux-0.24.9-amd64.deb.sha256) |
-| Windows 11, x64 | [Setup version](https://github.com/WaveboSF/Ocellux/releases/download/v0.24.9/Ocellux-0.24.9-Setup-x64.exe) | [SHA-256](https://github.com/WaveboSF/Ocellux/releases/download/v0.24.9/Ocellux-0.24.9-Setup-x64.exe.sha256) |
-| Windows 11, x64 | [Portable version](https://github.com/WaveboSF/Ocellux/releases/download/v0.24.9/Ocellux-0.24.9-portable-windows-x64.exe) | [SHA-256](https://github.com/WaveboSF/Ocellux/releases/download/v0.24.9/Ocellux-0.24.9-portable-windows-x64.exe.sha256) |
-| macOS 27, Apple silicon | [Universal setup (.zip)](https://github.com/WaveboSF/Ocellux/releases/download/v0.24.9/Ocellux-0.24.9-macOS-universal-Setup.zip) | [SHA-256](https://github.com/WaveboSF/Ocellux/releases/download/v0.24.9/Ocellux-0.24.9-macOS-universal-Setup.zip.sha256) |
+| Linux x86-64, per user | [Setup (.run)](https://github.com/WaveboSF/Ocellux/releases/download/v0.25/Ocellux-0.25-Setup-amd64.run) | [SHA-256](https://github.com/WaveboSF/Ocellux/releases/download/v0.25/Ocellux-0.25-Setup-amd64.run.sha256) |
+| Linux x86-64, Debian/Ubuntu | [Package (.deb)](https://github.com/WaveboSF/Ocellux/releases/download/v0.25/Ocellux-0.25-amd64.deb) | [SHA-256](https://github.com/WaveboSF/Ocellux/releases/download/v0.25/Ocellux-0.25-amd64.deb.sha256) |
+| Windows 11, x64 | [Setup version](https://github.com/WaveboSF/Ocellux/releases/download/v0.25/Ocellux-0.25-Setup-x64.exe) | [SHA-256](https://github.com/WaveboSF/Ocellux/releases/download/v0.25/Ocellux-0.25-Setup-x64.exe.sha256) |
+| Windows 11, x64 | [Portable version](https://github.com/WaveboSF/Ocellux/releases/download/v0.25/Ocellux-0.25-portable-windows-x64.exe) | [SHA-256](https://github.com/WaveboSF/Ocellux/releases/download/v0.25/Ocellux-0.25-portable-windows-x64.exe.sha256) |
+| macOS 27, Apple silicon | [Universal setup (.zip)](https://github.com/WaveboSF/Ocellux/releases/download/v0.25/Ocellux-0.25-macOS-universal-Setup.zip) | [SHA-256](https://github.com/WaveboSF/Ocellux/releases/download/v0.25/Ocellux-0.25-macOS-universal-Setup.zip.sha256) |
 
 Every download contains the complete viewer and works offline; nothing else needs to be installed for
 viewing and editing. Read [installation and requirements](INSTALL.md) before downloading. The interface is
@@ -30,7 +30,12 @@ in English and German and follows the system language.
   levels, so a large panorama shows within a second.
 - **Formats.** JPEG, PNG, GIF, BMP, TIFF, WebP, ICO, PNM, TGA, QOI, HDR and DDS. Camera RAW from Canon
   (CR2, CR3 and C-RAW), Nikon (NEF), Sony (ARW) and DNG, Apple ProRAW and Samsung Expert RAW included:
-  the camera's preview at once, the full picture developed in the background when you zoom in.
+  the camera's preview at once, the full picture developed in the background when you zoom in (except the
+  formats under Format limits, which stay at the camera's picture).
+- **Format limits.** These formats are limited in this build for patent and licence reasons. Canon CR3, Sony ARW in
+  the Compressed RAW 2 format and DNG files compressed with JPEG XL are shown through the picture the camera embeds
+  in the file; Ocellux does not develop their sensor data (some Sony cameras embed only a small picture, about
+  1616 x 1080). WebP and QOI pictures open, but Ocellux does not save as WebP or QOI.
 - **Compare.** **Image > Compare images...**, or two pictures chosen in the thumbnails, shows a second picture
   beside the first, with the same zoom and centre; both sides can be worked on.
 - **Straighten.** **Horizon** levels a picture by its straight lines and the sky line; **Image > Rotate...**
@@ -52,7 +57,7 @@ in English and German and follows the system language.
 - **Desktop.** Set a picture as wallpaper (KDE Plasma, GNOME, Windows, macOS), make Ocellux the default
   viewer (every setup asks), open a picture in another program, move files to the trash, search a folder.
 
-See the [0.24.9 release notes](docs/RELEASE_NOTES_0.24.9.md) for what is new.
+See the [0.25 release notes](docs/RELEASE_NOTES_0.25.md) for what is new.
 
 ## Works with UpScape
 
@@ -89,6 +94,8 @@ The watermark comes from the maintainer's own UpScape. The
 [third-party notices](LICENSES/) hold the full licence texts for each platform; every program carries
 them too, under **Help > Credits > Licence texts**. Warm thanks to the ArtCraft team and to everyone
 behind egui, image-rs and the other libraries Ocellux is built on.
+
+The Graphics Interchange Format(c) is the Copyright property of CompuServe Incorporated. GIF(sm) is a Service Mark property of CompuServe Incorporated.
 
 This repository distributes binary packages, user documentation and notices. Application source code
 is maintained privately. GitHub's automatically generated source archives contain this public
