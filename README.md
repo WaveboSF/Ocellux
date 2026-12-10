@@ -54,6 +54,13 @@ in English and German and follows the system language.
 
 See the [0.24.9 release notes](docs/RELEASE_NOTES_0.24.9.md) for what is new.
 
+## Works with UpScape
+
+[**UpScape**](https://github.com/WaveboSF/UpScape), the maintainer's AI image upscaler for Windows, Linux and macOS,
+enlarges a picture straight from Ocellux: **Image > Enlarge with UpScape (AI)...**, the picture's and the thumbnails'
+right-button menus and the Resize dialog open it in UpScape's window, and UpScape saves the result beside the original.
+Ocellux finds an installed UpScape by itself (UpScape 1.09 or later; on Linux and Windows 1.08 works too).
+
 ## Platform support
 
 | Platform | Package | Notes |
