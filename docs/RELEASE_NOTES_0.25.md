@@ -11,8 +11,9 @@ are below. See [installation and requirements](https://github.com/WaveboSF/Ocell
 - **Faster Reduce Noise.** Denoising and conversion to sRGB now use multiple CPU cores. In one 24-megapixel test,
   **Reduce Noise** at level 20 took about half a second, down from 3.3 seconds, with identical output.
 - **Adjust several pictures together.** Press **Ctrl+A** over the thumbnail strip to select the whole folder.
-  With the current picture selected, Brightness, Contrast, Saturation and Skin Tone apply to all selected pictures,
-  and their thumbnails show the changes. **Save pictures** can save copies or replace writable originals in their
+  With the current picture selected, the sliders, selections and edits such as cropping, rotating and filters apply
+  to all selected pictures, and their thumbnails show the changes at once; one **Undo** reverts the whole group. A
+  selection is placed at the same relative position on pictures of other sizes. **Save pictures** can save copies or replace writable originals in their
   own formats after two confirmations.
 - **Manage pictures from the thumbnails.** Move pictures to the trash from the thumbnail menu or with **Delete**.
   Trashing several pictures lists them and asks twice. The **Compare** and **Transfer** menu entries show picture
@@ -32,6 +33,19 @@ are below. See [installation and requirements](https://github.com/WaveboSF/Ocell
 - **Choose the default viewer on Windows.** In the setup, **Yes, and let me choose the picture types** now lists every
   format with a checkbox, and **Options > Set file associations** offers the same choice inside Ocellux: tick the
   formats, click **Apply**, then confirm on Windows' **Default apps** page. No administrator rights are needed.
+
+- **Open and refresh folders.** **File > Open folder** (**Ctrl+Shift+O**) shows the pictures directly in a folder.
+  New, removed and renamed pictures appear by themselves, and **Refresh** is in the picture and thumbnail menus.
+- **Save faster.** The picture's right-click menu starts with **Save**, **Save as** and **Refresh**. **Save as**
+  proposes the original name with the next free number and the original's format; the file type sets the extension.
+- **Selections.** A selection has a fine dashed outline and eight handles to resize it. **Enter** crops to the
+  selection; without one, Enter still switches to full screen.
+- **Wider adjustments.** Brightness and Contrast go from -100% to +100%, Noise/Denoise and Blur/Sharpen from -50 to
+  +50, with identical results for the values used before. A button beside the tools icon switches Brightness and
+  Contrast between a linear and a logarithmic response, for example for greyscale SEM pictures at full 16-bit depth.
+  A right click on a slider resets it.
+- **Left-handed shortcuts.** **Options > Left-handed shortcuts** adds keys for the most frequent actions on the right
+  side of the keyboard; the standard shortcuts stay valid.
 
 ## Downloads
 
