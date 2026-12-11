@@ -29,6 +29,9 @@ are below. See [installation and requirements](https://github.com/WaveboSF/Ocell
 - **File dialogs and Help.** A file dialog opens in a fallback folder if the last folder is unavailable. Ocellux
   remembers the last folder and opens only one dialog at a time. The **F1** Help index has shorter labels and a
   clearer layout.
+- **Choose the default viewer on Windows.** In the setup, **Yes, and let me choose the picture types** now lists every
+  format with a checkbox, and **Options > Set file associations** offers the same choice inside Ocellux: tick the
+  formats, click **Apply**, then confirm on Windows' **Default apps** page. No administrator rights are needed.
 
 ## Downloads
 

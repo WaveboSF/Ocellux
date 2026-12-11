@@ -66,8 +66,9 @@ viewer for the picture types you tick.
    and can start Ocellux at the end. An update keeps the choice it finds. Remove it through **Settings > Apps**.
 
 The portable version, **`Ocellux-0.25-portable-windows-x64.exe`**, is the program itself and runs without
-installing. Settings: `%APPDATA%\ocellux\settings.toml` for both. To make Ocellux the default viewer,
-use **Settings > Apps > Default apps** (Ocellux opens that page from **Options > Set file associations**).
+installing. Settings: `%APPDATA%\ocellux\settings.toml` for both. To make Ocellux the default viewer, use
+**Options > Set file associations**: choose all formats, the ones you tick, or none, click **Apply**, and confirm on
+the **Default apps** page that Ocellux then opens.
 
 ## macOS
 
@@ -93,7 +94,8 @@ Change All** in Finder.
 
 Every setup asks whether Ocellux should open your pictures: for all the formats it reads, for the ones you choose,
 or not at all. **Options > Set file associations** changes the choice later, and removing Ocellux gives the
-formats back to the programs that had them before. On Windows the setup registers Ocellux, and Windows has you
+formats back to the programs that had them before. On Windows the setup or **Options > Set file associations**
+registers Ocellux for the chosen formats (for your account, without administrator rights), and Windows has you
 confirm it once on its **Default apps** page, which Ocellux opens.
 
 ## First start
