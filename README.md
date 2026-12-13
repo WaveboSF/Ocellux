@@ -1,10 +1,11 @@
-# Ocellux 0.25
+# Ocellux 0.26
 
 **A fast image viewer and image optimizer for Linux, macOS and Windows 11.** Browse a folder, page through
 its pictures, compare two side by side, straighten a horizon, adjust colours and sharpness, and save a
-copy. Written in Rust. The name comes from *ocellus*, Latin for “little eye”.
+copy. Play videos from the same folder and export a clip without changing the original.
+Written in Rust. The name comes from *ocellus*, Latin for “little eye”.
 
-**[Download Ocellux 0.25](https://github.com/WaveboSF/Ocellux/releases/tag/v0.25)**
+**[Download Ocellux 0.26](https://github.com/WaveboSF/Ocellux/releases/tag/v0.26)**
 
 ![Ocellux on Linux showing a photo of a green parrot](docs/images/ocellux-0.24.5-linux.png)
 
@@ -12,17 +13,17 @@ copy. Written in Rust. The name comes from *ocellus*, Latin for “little eye”
 
 | Platform | Download | Checksum |
 |---|---|---|
-| Linux x86-64, per user | [Setup (.run)](https://github.com/WaveboSF/Ocellux/releases/download/v0.25/Ocellux-0.25-Setup-amd64.run) | [SHA-256](https://github.com/WaveboSF/Ocellux/releases/download/v0.25/Ocellux-0.25-Setup-amd64.run.sha256) |
-| Linux x86-64, Debian/Ubuntu | [Package (.deb)](https://github.com/WaveboSF/Ocellux/releases/download/v0.25/Ocellux-0.25-amd64.deb) | [SHA-256](https://github.com/WaveboSF/Ocellux/releases/download/v0.25/Ocellux-0.25-amd64.deb.sha256) |
-| Windows 11, x64 | [Setup version](https://github.com/WaveboSF/Ocellux/releases/download/v0.25/Ocellux-0.25-Setup-x64.exe) | [SHA-256](https://github.com/WaveboSF/Ocellux/releases/download/v0.25/Ocellux-0.25-Setup-x64.exe.sha256) |
-| Windows 11, x64 | [Portable version](https://github.com/WaveboSF/Ocellux/releases/download/v0.25/Ocellux-0.25-portable-windows-x64.exe) | [SHA-256](https://github.com/WaveboSF/Ocellux/releases/download/v0.25/Ocellux-0.25-portable-windows-x64.exe.sha256) |
-| macOS 27, Apple silicon | [Universal setup (.zip)](https://github.com/WaveboSF/Ocellux/releases/download/v0.25/Ocellux-0.25-macOS-universal-Setup.zip) | [SHA-256](https://github.com/WaveboSF/Ocellux/releases/download/v0.25/Ocellux-0.25-macOS-universal-Setup.zip.sha256) |
+| Linux x86-64, per user | [Setup (.run)](https://github.com/WaveboSF/Ocellux/releases/download/v0.26/Ocellux-0.26-Setup-amd64.run) | [SHA-256](https://github.com/WaveboSF/Ocellux/releases/download/v0.26/Ocellux-0.26-Setup-amd64.run.sha256) |
+| Linux x86-64, Debian/Ubuntu | [Package (.deb)](https://github.com/WaveboSF/Ocellux/releases/download/v0.26/Ocellux-0.26-amd64.deb) | [SHA-256](https://github.com/WaveboSF/Ocellux/releases/download/v0.26/Ocellux-0.26-amd64.deb.sha256) |
+| Windows 11, x64 | [Setup version](https://github.com/WaveboSF/Ocellux/releases/download/v0.26/Ocellux-0.26-Setup-x64.exe) | [SHA-256](https://github.com/WaveboSF/Ocellux/releases/download/v0.26/Ocellux-0.26-Setup-x64.exe.sha256) |
+| Windows 11, x64 | [Portable version](https://github.com/WaveboSF/Ocellux/releases/download/v0.26/Ocellux-0.26-portable-windows-x64.exe) | [SHA-256](https://github.com/WaveboSF/Ocellux/releases/download/v0.26/Ocellux-0.26-portable-windows-x64.exe.sha256) |
+| macOS 27, Apple silicon | [Universal setup (.zip)](https://github.com/WaveboSF/Ocellux/releases/download/v0.26/Ocellux-0.26-macOS-universal-Setup.zip) | [SHA-256](https://github.com/WaveboSF/Ocellux/releases/download/v0.26/Ocellux-0.26-macOS-universal-Setup.zip.sha256) |
 
-All 0.25 downloads work offline for viewing and editing photos. Read [installation and requirements](INSTALL.md)
+All 0.26 downloads work offline for viewing and editing photos. Read [installation and requirements](INSTALL.md)
 before downloading. The interface is in English and German and follows the system language.
 
-> **Video support starts with Ocellux 0.26.** Playback and export require **FFmpeg**, a separate download.
-> Ocellux does not include FFmpeg. Photos work without it. See [FFmpeg installation and Windows 11 PATH instructions](INSTALL.md#ffmpeg-for-video-in-ocellux-026).
+> **Videos require a separate FFmpeg installation.** Ocellux does not include FFmpeg. Photos work without it.
+> For playback sound you also need `ffplay`. [Install FFmpeg and check your Windows 11 user PATH](INSTALL.md#ffmpeg-for-video-in-ocellux-026).
 
 ## What it does
 
@@ -30,6 +31,12 @@ before downloading. The interface is in English and German and follows the syste
   **thumbnail strip** under the picture (**T**), or open the folder grid (**Shift+T**) with thumbnails up to 512 points. Zoom around the
   pointer, full screen, slideshow and automatic viewing. Pictures up to 4 GiB decoded open from tiled
   levels, so a large panorama shows within a second.
+- **Videos.** Browse videos alongside your photos. Press **Space** to play or pause.
+  Use **Options > Show videos in folders** to control which media you see.
+- **Export a clip.** Set the start and end, turn the picture in 90° steps with **L** or **R**, and choose MP4,
+  MKV or MOV. Keep the suggested name or enter your own. The original stays untouched.
+- **F3 shortcuts.** Open a picture in UpScape or a video in [Batch Cutter](https://github.com/WaveboSF/Batch-Cutter).
+  **Shift+F3** lets you choose which marks and rotation to send to Batch Cutter 0.99 or later.
 - **Formats.** JPEG, PNG, GIF, BMP, TIFF, WebP, ICO, PNM, TGA, QOI, HDR and DDS. Camera RAW from Canon
   (CR2, CR3 and C-RAW), Nikon (NEF), Sony (ARW) and DNG, Apple ProRAW and Samsung Expert RAW included:
   the camera's preview at once, the full picture developed in the background when you zoom in (except the
@@ -59,7 +66,7 @@ before downloading. The interface is in English and German and follows the syste
 - **Desktop.** Set a picture as wallpaper (KDE Plasma, GNOME, Windows, macOS), make Ocellux the default
   viewer (every setup asks), open a picture in another program, move files to the trash, search a folder.
 
-See the [0.25 release notes](docs/RELEASE_NOTES_0.25.md) for what is new.
+See the [0.26 release notes](docs/RELEASE_NOTES_0.26.md) for what is new.
 
 ## Works with UpScape
 

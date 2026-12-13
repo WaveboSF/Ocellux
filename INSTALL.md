@@ -1,9 +1,10 @@
-# Installing Ocellux 0.25
+# Installing Ocellux 0.26
 
 Download one package for your system from the
-[0.25 release](https://github.com/WaveboSF/Ocellux/releases/tag/v0.25), together with its `.sha256`
-file, or check all of them against `SHA256SUMS`. Every package contains the complete viewer and works
-offline. Your pictures and settings stay when you update or remove Ocellux.
+[0.26 release](https://github.com/WaveboSF/Ocellux/releases/tag/v0.26), together with its `.sha256`
+file, or check all of them against `SHA256SUMS`. Every package supports offline photo viewing and editing.
+[Video features require FFmpeg](#ffmpeg-for-video-in-ocellux-026). Updating keeps your pictures and settings.
+When uninstalling, you can choose whether to remove your settings.
 
 ## Requirements
 
@@ -17,16 +18,16 @@ offline. Your pictures and settings stay when you update or remove Ocellux.
 
 ## Linux
 
-**Per-user setup (`Ocellux-0.25-Setup-amd64.run`).**
+**Per-user setup (`Ocellux-0.26-Setup-amd64.run`).**
 
 1. Check the download:
 
    ```sh
-   sha256sum -c Ocellux-0.25-Setup-amd64.run.sha256
+   sha256sum -c Ocellux-0.26-Setup-amd64.run.sha256
    ```
 
 2. Double-click the file. If downloading removed its executable permission, enable **Allow executing as
-   a program** in the file's properties first, or run `chmod +x Ocellux-0.25-Setup-amd64.run`.
+   a program** in the file's properties first, or run `chmod +x Ocellux-0.26-Setup-amd64.run`.
    The file is Ocellux itself: started under this name it opens its setup window.
 3. The setup shows the installation folder, initially `~/.local/opt/Ocellux`; type or browse to another
    one if you like, choose whether to put an icon on the desktop, then choose **Install**. It installs for
@@ -36,10 +37,10 @@ offline. Your pictures and settings stay when you update or remove Ocellux.
    pictures, settings and other files in the folder stay. Without a window: `ocellux --remove`,
    `ocellux --status`, `ocellux --install-to FOLDER`.
 
-**Debian package (`Ocellux-0.25-amd64.deb`).** Install it with Discover or with
+**Debian package (`Ocellux-0.26-amd64.deb`).** Install it with Discover or with
 
 ```sh
-sudo apt install ./Ocellux-0.25-amd64.deb
+sudo apt install ./Ocellux-0.26-amd64.deb
 ```
 
 It installs the program at `/usr/lib/ocellux` with a menu entry. The first start asks once whether to put
@@ -53,10 +54,10 @@ viewer for the picture types you tick.
 1. Check the download in PowerShell and compare the result with the `.sha256` file:
 
    ```powershell
-   certutil -hashfile Ocellux-0.25-Setup-x64.exe SHA256
+   certutil -hashfile Ocellux-0.26-Setup-x64.exe SHA256
    ```
 
-2. Run the setup version, **`Ocellux-0.25-Setup-x64.exe`**. The downloads are not signed, so Windows may show a SmartScreen
+2. Run the setup version, **`Ocellux-0.26-Setup-x64.exe`**. The downloads are not signed, so Windows may show a SmartScreen
    warning; check the download, then choose **More info > Run anyway**.
 3. On an administrator's account Windows asks for confirmation (UAC) when the setup starts, and the setup
    asks whether to install Ocellux for all users of the computer (`Program Files\Ocellux`) or only for you
@@ -65,7 +66,7 @@ viewer for the picture types you tick.
    own, and without one the setup says an administrator is needed. **Browse** chooses another folder. The setup offers a desktop icon
    and can start Ocellux at the end. An update keeps the choice it finds. Remove it through **Settings > Apps**.
 
-The portable version, **`Ocellux-0.25-portable-windows-x64.exe`**, is the program itself and runs without
+The portable version, **`Ocellux-0.26-portable-windows-x64.exe`**, is the program itself and runs without
 installing. Settings: `%APPDATA%\ocellux\settings.toml` for both. To make Ocellux the default viewer, use
 **Options > Set file associations**: choose all formats, the ones you tick, or none, click **Apply**, and confirm on
 the **Default apps** page that Ocellux then opens.
@@ -75,7 +76,7 @@ the **Default apps** page that Ocellux then opens.
 1. Check the download:
 
    ```sh
-   shasum -a 256 -c Ocellux-0.25-macOS-universal-Setup.zip.sha256
+   shasum -a 256 -c Ocellux-0.26-macOS-universal-Setup.zip.sha256
    ```
 
 2. Extract the ZIP and open **Ocellux Setup.app**. The app and its setup are signed ad hoc, not by an
@@ -92,9 +93,9 @@ Change All** in Finder.
 
 ## FFmpeg for video in Ocellux 0.26
 
-**Ocellux does not include FFmpeg.** You can view and edit photos without it. Starting with Ocellux 0.26,
-video previews, playback and export require a separate FFmpeg installation. Playback sound also needs
-`ffplay`. Installing FFmpeg does not add video support to Ocellux 0.25.
+**Ocellux does not include FFmpeg.** You can view and edit photos without it.
+Video previews, playback and export require a separate FFmpeg installation. Playback sound also needs
+`ffplay`. You can toggle **Options > Show videos in folders** independently of your default apps.
 
 ### Windows 11 setup
 
@@ -132,15 +133,33 @@ start with step 4. If the check fails, use steps 2 and 3 to locate the correct f
    Each command should show a version. If Windows cannot find a command, check that the folder added
    to Path contains the corresponding `.exe` directly. Close and reopen Ocellux, then open a video.
 
+### Check your saved Windows user PATH
+
+In PowerShell, run this read-only check after either installation method. It looks for `ffmpeg.exe`
+in local drive folders listed in the [saved user PATH](https://learn.microsoft.com/en-us/dotnet/api/system.environmentvariabletarget).
+It does not run the program or change any settings.
+
+```powershell
+[Environment]::GetEnvironmentVariable('Path', 'User') -split ';' | ForEach-Object {
+    $dir = [Environment]::ExpandEnvironmentVariables($_.Trim().Trim('"'))
+    if ($dir -match '^[A-Za-z]:\\' -and (Test-Path -LiteralPath "$dir\ffmpeg.exe" -PathType Leaf)) {
+        $dir
+    }
+}
+```
+
+A folder in the output confirms that the saved user PATH contains an entry where Windows can find
+`ffmpeg.exe`. The folder name may contain `WinGet` instead of `FFmpeg`. If there is no output but
+`ffmpeg -version` works, Windows may have found it through the system PATH or the current session.
+
 ### Linux and macOS
 
-If FFmpeg is missing and a supported package manager is available, interactive setup preselects the
-download. Clear the checkbox to continue without it. You can also install FFmpeg separately through
+If FFmpeg is missing and a supported package manager is available, interactive setup offers a download.
+Leave the box unchecked to skip it. You can also install FFmpeg separately through
 your distribution's package manager on Linux or Homebrew on macOS. The
 [FFmpeg download page](https://ffmpeg.org/download.html) also lists packages by platform.
 
-In Ocellux 0.26, press **F1** and search for **FFmpeg** to find these hints again. A grey film frame
-can mean that Ocellux could not find FFmpeg or that FFmpeg could not read that particular file.
+A grey film frame can mean that Ocellux could not find FFmpeg or that FFmpeg could not read that particular file.
 
 ## Default viewer
 
