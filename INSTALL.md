@@ -96,9 +96,20 @@ Change All** in Finder.
 video previews, playback and export require a separate FFmpeg installation. Playback sound also needs
 `ffplay`. Installing FFmpeg does not add video support to Ocellux 0.25.
 
+### Windows 11 setup
+
+If FFmpeg is missing and WinGet is available, the video setup **preselects** the option to install FFmpeg
+and add it to your **user PATH**. This lets you run `ffmpeg` from a new terminal. Choose **Apply and install
+FFmpeg** to have WinGet download `Gyan.FFmpeg` for your account and accept its source and package agreements.
+WinGet manages the PATH entry. Ocellux checks that FFmpeg starts through the saved user PATH.
+
+For photos only or a manual installation, **clear the checkbox** before applying your settings.
+That skips both the download and the PATH change. **Skip** leaves the video settings unchanged as well.
+
 ### Windows 11 ZIP and user PATH
 
-If you already installed FFmpeg, start with step 4. These steps also work with portable Ocellux.
+Follow these steps for portable Ocellux or if WinGet is unavailable. If FFmpeg is already installed,
+start with step 4. If the check fails, use steps 2 and 3 to locate the correct folder and add it to Path.
 
 1. On the [FFmpeg download page](https://ffmpeg.org/download.html), go to **Windows EXE Files** and
    follow **Windows builds from gyan.dev**. Under [release builds](https://www.gyan.dev/ffmpeg/builds/),
@@ -123,7 +134,9 @@ If you already installed FFmpeg, start with step 4. These steps also work with p
 
 ### Linux and macOS
 
-Use your distribution's package manager on Linux or Homebrew on macOS. The
+If FFmpeg is missing and a supported package manager is available, interactive setup preselects the
+download. Clear the checkbox to continue without it. You can also install FFmpeg separately through
+your distribution's package manager on Linux or Homebrew on macOS. The
 [FFmpeg download page](https://ffmpeg.org/download.html) also lists packages by platform.
 
 In Ocellux 0.26, press **F1** and search for **FFmpeg** to find these hints again. A grey film frame
