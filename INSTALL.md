@@ -90,6 +90,45 @@ Settings: `~/Library/Application Support/ocellux/settings.toml`. **Options > Set
 Ocellux the default app for the types you tick (macOS 12 or later), as does **Get Info > Open with >
 Change All** in Finder.
 
+## FFmpeg for video in Ocellux 0.26
+
+**Ocellux does not include FFmpeg.** You can view and edit photos without it. Starting with Ocellux 0.26,
+video previews, playback and export require a separate FFmpeg installation. Playback sound also needs
+`ffplay`. Installing FFmpeg does not add video support to Ocellux 0.25.
+
+### Windows 11 ZIP and user PATH
+
+If you already installed FFmpeg, start with step 4. These steps also work with portable Ocellux.
+
+1. On the [FFmpeg download page](https://ffmpeg.org/download.html), go to **Windows EXE Files** and
+   follow **Windows builds from gyan.dev**. Under [release builds](https://www.gyan.dev/ffmpeg/builds/),
+   choose `ffmpeg-release-essentials.zip`. The large **Download Source Code** button is for developers.
+2. In File Explorer, right-click the ZIP and choose **Extract All**. Keep the extracted folder in a
+   permanent location. Open its `bin` folder and check for `ffmpeg.exe` and `ffplay.exe`. These are
+   command-line tools. There is no setup wizard in the ZIP. Copy the full **folder** path from the
+   address bar, for example `C:\Tools\ffmpeg\bin` if that is where you put the files.
+3. In Start, search for **Edit environment variables for your account**. Under **User variables**,
+   select **Path > Edit > New** and paste the folder path. Keep all existing entries. If your account has
+   no **Path**, choose **New** under **User variables**, name it `Path` and paste the folder path as its value.
+   Confirm with **OK** in each window. See [Microsoft’s guide to environment variables](https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.core/about/about_environment_variables).
+4. Open a **new** PowerShell window and run each check separately.
+
+   ```powershell
+   ffmpeg -version
+   ffplay -version
+   ```
+
+   Each command should show a version. If Windows cannot find a command, check that the folder added
+   to Path contains the corresponding `.exe` directly. Close and reopen Ocellux, then open a video.
+
+### Linux and macOS
+
+Use your distribution's package manager on Linux or Homebrew on macOS. The
+[FFmpeg download page](https://ffmpeg.org/download.html) also lists packages by platform.
+
+In Ocellux 0.26, press **F1** and search for **FFmpeg** to find these hints again. A grey film frame
+can mean that Ocellux could not find FFmpeg or that FFmpeg could not read that particular file.
+
 ## Default viewer
 
 Every setup asks whether Ocellux should open your pictures: for all the formats it reads, for the ones you choose,

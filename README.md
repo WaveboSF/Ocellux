@@ -18,9 +18,11 @@ copy. Written in Rust. The name comes from *ocellus*, Latin for “little eye”
 | Windows 11, x64 | [Portable version](https://github.com/WaveboSF/Ocellux/releases/download/v0.25/Ocellux-0.25-portable-windows-x64.exe) | [SHA-256](https://github.com/WaveboSF/Ocellux/releases/download/v0.25/Ocellux-0.25-portable-windows-x64.exe.sha256) |
 | macOS 27, Apple silicon | [Universal setup (.zip)](https://github.com/WaveboSF/Ocellux/releases/download/v0.25/Ocellux-0.25-macOS-universal-Setup.zip) | [SHA-256](https://github.com/WaveboSF/Ocellux/releases/download/v0.25/Ocellux-0.25-macOS-universal-Setup.zip.sha256) |
 
-Every download contains the complete viewer and works offline; nothing else needs to be installed for
-viewing and editing. Read [installation and requirements](INSTALL.md) before downloading. The interface is
-in English and German and follows the system language.
+All 0.25 downloads work offline for viewing and editing photos. Read [installation and requirements](INSTALL.md)
+before downloading. The interface is in English and German and follows the system language.
+
+> **Video support starts with Ocellux 0.26.** Playback and export require **FFmpeg**, a separate download.
+> Ocellux does not include FFmpeg. Photos work without it. See [FFmpeg installation and Windows 11 PATH instructions](INSTALL.md#ffmpeg-for-video-in-ocellux-026).
 
 ## What it does
 
