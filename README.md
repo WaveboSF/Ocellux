@@ -1,13 +1,13 @@
-# Ocellux
+# Ocellux 0.27
 
-**A fast image viewer and image optimizer for Linux, macOS and Windows 11.** Browse a folder, page through
-its pictures, compare two side by side, straighten a horizon, adjust colours and sharpness, and save a
-copy. Play videos from the same folder and export a clip without changing the original.
-Written in Rust. The name comes from *ocellus*, Latin for “little eye”.
+**Ocellux is a free image viewer and photo editor for Linux, macOS and Windows 11.**
+Browse a folder, compare photos side by side, straighten a horizon and save an edited copy.
+You can also play videos and export a clip without changing the original.
 
-**[Download Ocellux 0.26](https://github.com/WaveboSF/Ocellux/releases/tag/v0.26)** · [0.26 release notes](docs/RELEASE_NOTES_0.26.md)
+**New in 0.27** · Capture your screen or select a region and open it directly in Ocellux.
+[How to take a screenshot](#screenshots-in-027)
 
-**In testing** · [Ocellux 0.27](docs/RELEASE_NOTES_0.27.md) adds screenshots. The downloads below are for 0.26.
+**[Download Ocellux 0.27](https://github.com/WaveboSF/Ocellux/releases/tag/v0.27)** · [Release notes](docs/RELEASE_NOTES_0.27.md)
 
 ![Ocellux on Linux showing a photo of a green parrot](docs/images/ocellux-0.24.5-linux.png)
 
@@ -15,29 +15,35 @@ Written in Rust. The name comes from *ocellus*, Latin for “little eye”.
 
 | Platform | Download | Checksum |
 |---|---|---|
-| Linux x86-64, per user | [Setup (.run)](https://github.com/WaveboSF/Ocellux/releases/download/v0.26/Ocellux-0.26-Setup-amd64.run) | [SHA-256](https://github.com/WaveboSF/Ocellux/releases/download/v0.26/Ocellux-0.26-Setup-amd64.run.sha256) |
-| Linux x86-64, Debian/Ubuntu | [Package (.deb)](https://github.com/WaveboSF/Ocellux/releases/download/v0.26/Ocellux-0.26-amd64.deb) | [SHA-256](https://github.com/WaveboSF/Ocellux/releases/download/v0.26/Ocellux-0.26-amd64.deb.sha256) |
-| Windows 11, x64 | [Setup version](https://github.com/WaveboSF/Ocellux/releases/download/v0.26/Ocellux-0.26-Setup-x64.exe) | [SHA-256](https://github.com/WaveboSF/Ocellux/releases/download/v0.26/Ocellux-0.26-Setup-x64.exe.sha256) |
-| Windows 11, x64 | [Portable version](https://github.com/WaveboSF/Ocellux/releases/download/v0.26/Ocellux-0.26-portable-windows-x64.exe) | [SHA-256](https://github.com/WaveboSF/Ocellux/releases/download/v0.26/Ocellux-0.26-portable-windows-x64.exe.sha256) |
-| macOS 27, Apple silicon | [Universal setup (.zip)](https://github.com/WaveboSF/Ocellux/releases/download/v0.26/Ocellux-0.26-macOS-universal-Setup.zip) | [SHA-256](https://github.com/WaveboSF/Ocellux/releases/download/v0.26/Ocellux-0.26-macOS-universal-Setup.zip.sha256) |
+| Linux x86-64, per user | [Setup (.run)](https://github.com/WaveboSF/Ocellux/releases/download/v0.27/Ocellux-0.27-Setup-amd64.run) | [SHA-256](https://github.com/WaveboSF/Ocellux/releases/download/v0.27/Ocellux-0.27-Setup-amd64.run.sha256) |
+| Linux x86-64, Debian/Ubuntu | [Package (.deb)](https://github.com/WaveboSF/Ocellux/releases/download/v0.27/Ocellux-0.27-amd64.deb) | [SHA-256](https://github.com/WaveboSF/Ocellux/releases/download/v0.27/Ocellux-0.27-amd64.deb.sha256) |
+| Windows 11, x64 | [Setup version](https://github.com/WaveboSF/Ocellux/releases/download/v0.27/Ocellux-0.27-Setup-x64.exe) | [SHA-256](https://github.com/WaveboSF/Ocellux/releases/download/v0.27/Ocellux-0.27-Setup-x64.exe.sha256) |
+| Windows 11, x64 | [Portable version](https://github.com/WaveboSF/Ocellux/releases/download/v0.27/Ocellux-0.27-portable-windows-x64.exe) | [SHA-256](https://github.com/WaveboSF/Ocellux/releases/download/v0.27/Ocellux-0.27-portable-windows-x64.exe.sha256) |
+| macOS 27, Apple silicon | [Universal setup (.zip)](https://github.com/WaveboSF/Ocellux/releases/download/v0.27/Ocellux-0.27-macOS-universal-Setup.zip) | [SHA-256](https://github.com/WaveboSF/Ocellux/releases/download/v0.27/Ocellux-0.27-macOS-universal-Setup.zip.sha256) |
 
-All 0.26 downloads work offline for viewing and editing photos. Read [installation and requirements](INSTALL.md)
+All five packages work offline for viewing and editing photos. Read [installation and requirements](INSTALL.md)
 before downloading. The interface is in English and German and follows the system language.
 
 > **Videos require a separate FFmpeg installation.** Ocellux does not include FFmpeg. Photos work without it.
-> For playback sound you also need `ffplay`. [Install FFmpeg and check your Windows 11 user PATH](INSTALL.md#ffmpeg-for-video-in-ocellux-026).
+> For playback sound you also need `ffplay`. [Install FFmpeg and check your Windows 11 user PATH](INSTALL.md#ffmpeg-for-video).
 
 ## Screenshots in 0.27
 
 Click the screen-and-pointer button beside the wrench or choose **File > Screenshot**.
-**Entire screen** opens the capture as a new picture. **Select region…** freezes the desktop so you can
-draw, move and resize the selection before opening it. Press **Enter** to keep the selection or **Esc**
-to cancel. Use **Save as** when you are ready to write a file.
+
+- **Entire screen** opens a new, unsaved picture. On macOS, this captures the main display.
+- **Select region…** freezes the screen. Choose Rectangle, Circle, Polygon or Magic finger at the
+  top centre. Drag inside the selection to move it, use the arrow keys for fine adjustments or
+  drag an edge to resize it.
+
+Press **Enter** to accept a selection or **Esc** to return to your previous picture. For an open
+polygon, the first **Enter** closes the outline. Choose **Save as** to keep the result. PNG preserves
+the transparent areas outside a circle or polygon.
 
 See the [selection tools and controls](docs/RELEASE_NOTES_0.27.md#selecting-a-region)
 and [screenshot requirements](INSTALL.md#screenshots-in-027).
 
-## What 0.26 does
+## Features
 
 - **View.** One picture fills the window; page through the folder with Shift+wheel, the keys or the
   **thumbnail strip** under the picture (**T**), or open the folder grid (**Shift+T**) with thumbnails up to 512 points. Zoom around the
@@ -94,6 +100,8 @@ Ocellux finds an installed UpScape by itself (UpScape 1.09 or later; on Linux an
 | macOS 27 or newer, Apple silicon | Universal setup | Signed ad hoc; the app also carries an Intel build for older Intel Macs (untested; the setup warns below macOS 27) |
 
 ## Contributors
+
+Ocellux is written in Rust. Its name comes from *ocellus*, Latin for “little eye”.
 
 Ocellux is built and maintained by [S.F. / WaveboSF](https://github.com/WaveboSF),
 with plenty of help from [**Anthropic Claude**](https://github.com/claude) and [**OpenAI Codex**](https://github.com/codex).

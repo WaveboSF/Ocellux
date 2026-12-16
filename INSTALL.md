@@ -1,13 +1,12 @@
-# Installing Ocellux 0.26
+# Installing Ocellux 0.27
 
 Download one package for your system from the
-[0.26 release](https://github.com/WaveboSF/Ocellux/releases/tag/v0.26), together with its `.sha256`
+[0.27 release](https://github.com/WaveboSF/Ocellux/releases/tag/v0.27), together with its `.sha256`
 file, or check all of them against `SHA256SUMS`. Every package supports offline photo viewing and editing.
-[Video features require FFmpeg](#ffmpeg-for-video-in-ocellux-026). Updating keeps your pictures and settings.
+[Video features require FFmpeg](#ffmpeg-for-video). Updating keeps your pictures and settings.
 When uninstalling, you can choose whether to remove your settings.
 
-For the [0.27 test version](docs/RELEASE_NOTES_0.27.md), see [screenshot requirements](#screenshots-in-027).
-The packages linked above are for 0.26.
+See [screenshot requirements](#screenshots-in-027) for Linux capture tools and macOS permissions.
 
 ## Requirements
 
@@ -21,16 +20,16 @@ The packages linked above are for 0.26.
 
 ## Linux
 
-**Per-user setup (`Ocellux-0.26-Setup-amd64.run`).**
+**Per-user setup (`Ocellux-0.27-Setup-amd64.run`).**
 
 1. Check the download:
 
    ```sh
-   sha256sum -c Ocellux-0.26-Setup-amd64.run.sha256
+   sha256sum -c Ocellux-0.27-Setup-amd64.run.sha256
    ```
 
 2. Double-click the file. If downloading removed its executable permission, enable **Allow executing as
-   a program** in the file's properties first, or run `chmod +x Ocellux-0.26-Setup-amd64.run`.
+   a program** in the file's properties first, or run `chmod +x Ocellux-0.27-Setup-amd64.run`.
    The file is Ocellux itself: started under this name it opens its setup window.
 3. The setup shows the installation folder, initially `~/.local/opt/Ocellux`; type or browse to another
    one if you like, choose whether to put an icon on the desktop, then choose **Install**. It installs for
@@ -40,10 +39,10 @@ The packages linked above are for 0.26.
    pictures, settings and other files in the folder stay. Without a window: `ocellux --remove`,
    `ocellux --status`, `ocellux --install-to FOLDER`.
 
-**Debian package (`Ocellux-0.26-amd64.deb`).** Install it with Discover or with
+**Debian package (`Ocellux-0.27-amd64.deb`).** Install it with Discover or with
 
 ```sh
-sudo apt install ./Ocellux-0.26-amd64.deb
+sudo apt install ./Ocellux-0.27-amd64.deb
 ```
 
 It installs the program at `/usr/lib/ocellux` with a menu entry. The first start asks once whether to put
@@ -57,10 +56,10 @@ viewer for the picture types you tick.
 1. Check the download in PowerShell and compare the result with the `.sha256` file:
 
    ```powershell
-   certutil -hashfile Ocellux-0.26-Setup-x64.exe SHA256
+   certutil -hashfile Ocellux-0.27-Setup-x64.exe SHA256
    ```
 
-2. Run the setup version, **`Ocellux-0.26-Setup-x64.exe`**. The downloads are not signed, so Windows may show a SmartScreen
+2. Run the setup version, **`Ocellux-0.27-Setup-x64.exe`**. The downloads are not signed, so Windows may show a SmartScreen
    warning; check the download, then choose **More info > Run anyway**.
 3. On an administrator's account Windows asks for confirmation (UAC) when the setup starts, and the setup
    asks whether to install Ocellux for all users of the computer (`Program Files\Ocellux`) or only for you
@@ -69,7 +68,7 @@ viewer for the picture types you tick.
    own, and without one the setup says an administrator is needed. **Browse** chooses another folder. The setup offers a desktop icon
    and can start Ocellux at the end. An update keeps the choice it finds. Remove it through **Settings > Apps**.
 
-The portable version, **`Ocellux-0.26-portable-windows-x64.exe`**, is the program itself and runs without
+The portable version, **`Ocellux-0.27-portable-windows-x64.exe`**, is the program itself and runs without
 installing. Settings: `%APPDATA%\ocellux\settings.toml` for both. To make Ocellux the default viewer, use
 **Options > Set file associations**: choose all formats, the ones you tick, or none, click **Apply**, and confirm on
 the **Default apps** page that Ocellux then opens.
@@ -79,7 +78,7 @@ the **Default apps** page that Ocellux then opens.
 1. Check the download:
 
    ```sh
-   shasum -a 256 -c Ocellux-0.26-macOS-universal-Setup.zip.sha256
+   shasum -a 256 -c Ocellux-0.27-macOS-universal-Setup.zip.sha256
    ```
 
 2. Extract the ZIP and open **Ocellux Setup.app**. The app and its setup are signed ad hoc, not by an
@@ -96,7 +95,8 @@ Change All** in Finder.
 
 ## Screenshots in 0.27
 
-The 0.27 test version adds **File > Screenshot**. Taking a screenshot works without FFmpeg.
+Choose **File > Screenshot** to capture the screen or [select a region](docs/RELEASE_NOTES_0.27.md#selecting-a-region).
+Screenshots work without FFmpeg.
 
 - **Linux.** Ocellux uses Spectacle or GNOME Screenshot. On X11 it can also use Scrot.
   If none is available, install a suitable tool through your distribution's package manager.
@@ -107,7 +107,7 @@ The 0.27 test version adds **File > Screenshot**. Taking a screenshot works with
   **+** and select the installed `Ocellux.app` in `~/Applications` or `/Applications`. Restart Ocellux
   if macOS asks you to, then try **File > Screenshot** again.
 
-## FFmpeg for video in Ocellux 0.26
+## FFmpeg for video
 
 **Ocellux does not include FFmpeg.** You can view and edit photos without it.
 Video previews, playback and export require a separate FFmpeg installation. Playback sound also needs
