@@ -9,9 +9,9 @@ You can also play videos and export a clip without changing the original.
 
 **[Download Ocellux 0.27](https://github.com/WaveboSF/Ocellux/releases/tag/v0.27)** · [Release notes](docs/RELEASE_NOTES_0.27.md)
 
-![Ocellux on Linux showing a photo of a green parrot](docs/images/ocellux-0.24.5-linux.png)
+![Ocellux 0.27 showing Coco, a green parrot, with the screenshot menu open and Select region highlighted](docs/images/ocellux-0.27-linux.png)
 
-*Ocellux on Linux — Coco, with the selection tools, the adjust bar and the filter bar above the picture.*
+*Ocellux 0.27 on Linux. Click the screen icon beside the wrench to capture the entire screen or select a region.*
 
 | Platform | Download | Checksum |
 |---|---|---|
