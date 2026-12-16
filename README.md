@@ -1,11 +1,13 @@
-# Ocellux 0.26
+# Ocellux
 
 **A fast image viewer and image optimizer for Linux, macOS and Windows 11.** Browse a folder, page through
 its pictures, compare two side by side, straighten a horizon, adjust colours and sharpness, and save a
 copy. Play videos from the same folder and export a clip without changing the original.
 Written in Rust. The name comes from *ocellus*, Latin for “little eye”.
 
-**[Download Ocellux 0.26](https://github.com/WaveboSF/Ocellux/releases/tag/v0.26)**
+**[Download Ocellux 0.26](https://github.com/WaveboSF/Ocellux/releases/tag/v0.26)** · [0.26 release notes](docs/RELEASE_NOTES_0.26.md)
+
+**In testing** · [Ocellux 0.27](docs/RELEASE_NOTES_0.27.md) adds screenshots. The downloads below are for 0.26.
 
 ![Ocellux on Linux showing a photo of a green parrot](docs/images/ocellux-0.24.5-linux.png)
 
@@ -25,7 +27,17 @@ before downloading. The interface is in English and German and follows the syste
 > **Videos require a separate FFmpeg installation.** Ocellux does not include FFmpeg. Photos work without it.
 > For playback sound you also need `ffplay`. [Install FFmpeg and check your Windows 11 user PATH](INSTALL.md#ffmpeg-for-video-in-ocellux-026).
 
-## What it does
+## Screenshots in 0.27
+
+Click the screen-and-pointer button beside the wrench or choose **File > Screenshot**.
+**Entire screen** opens the capture as a new picture. **Select region…** freezes the desktop so you can
+draw, move and resize the selection before opening it. Press **Enter** to keep the selection or **Esc**
+to cancel. Use **Save as** when you are ready to write a file.
+
+See the [selection tools and controls](docs/RELEASE_NOTES_0.27.md#selecting-a-region)
+and [screenshot requirements](INSTALL.md#screenshots-in-027).
+
+## What 0.26 does
 
 - **View.** One picture fills the window; page through the folder with Shift+wheel, the keys or the
   **thumbnail strip** under the picture (**T**), or open the folder grid (**Shift+T**) with thumbnails up to 512 points. Zoom around the
@@ -65,8 +77,6 @@ before downloading. The interface is in English and German and follows the syste
   or copy them into a new folder.
 - **Desktop.** Set a picture as wallpaper (KDE Plasma, GNOME, Windows, macOS), make Ocellux the default
   viewer (every setup asks), open a picture in another program, move files to the trash, search a folder.
-
-See the [0.26 release notes](docs/RELEASE_NOTES_0.26.md) for what is new.
 
 ## Works with UpScape
 

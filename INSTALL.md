@@ -6,6 +6,9 @@ file, or check all of them against `SHA256SUMS`. Every package supports offline 
 [Video features require FFmpeg](#ffmpeg-for-video-in-ocellux-026). Updating keeps your pictures and settings.
 When uninstalling, you can choose whether to remove your settings.
 
+For the [0.27 test version](docs/RELEASE_NOTES_0.27.md), see [screenshot requirements](#screenshots-in-027).
+The packages linked above are for 0.26.
+
 ## Requirements
 
 | Requirement | Linux | Windows | macOS |
@@ -90,6 +93,19 @@ On a Mac older than macOS 27 the setup says so before installing; Ocellux may no
 Settings: `~/Library/Application Support/ocellux/settings.toml`. **Options > Set file associations** makes
 Ocellux the default app for the types you tick (macOS 12 or later), as does **Get Info > Open with >
 Change All** in Finder.
+
+## Screenshots in 0.27
+
+The 0.27 test version adds **File > Screenshot**. Taking a screenshot works without FFmpeg.
+
+- **Linux.** Ocellux uses Spectacle or GNOME Screenshot. On X11 it can also use Scrot.
+  If none is available, install a suitable tool through your distribution's package manager.
+- **Windows 11.** Ocellux uses Windows' built-in screen capture functions.
+- **macOS.** The first time you request a screenshot, macOS may ask for screen recording permission.
+  If access is still missing, Ocellux offers **Open System Settings**. Under **Privacy & Security >
+  Screen & System Audio Recording**, enable **Ocellux**. If your copy is missing from the list, use
+  **+** and select the installed `Ocellux.app` in `~/Applications` or `/Applications`. Restart Ocellux
+  if macOS asks you to, then try **File > Screenshot** again.
 
 ## FFmpeg for video in Ocellux 0.26
 
