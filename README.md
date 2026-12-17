@@ -1,13 +1,16 @@
-# Ocellux 0.27
+# Ocellux 0.28
 
 **Ocellux is a free image viewer and photo editor for Linux, macOS and Windows 11.**
 Browse a folder, compare photos side by side, straighten a horizon and save an edited copy.
 You can also play videos and export a clip without changing the original.
 
-**New in 0.27** · Capture your screen or select a region and open it directly in Ocellux.
-[How to take a screenshot](#screenshots-in-027)
+**New in 0.28** · Open a folder with picture previews in Explorer, Finder or your Linux file
+manager and keep your default viewer. In Ocellux, press **T** to show thumbnails in full screen.
+On macOS, switching back restores your window size.
+Copied selections keep the visible tone corrections. After **Copy**, clear the selection with
+**Esc**, then use **Paste** to edit the copy as a new picture.
 
-**[Download Ocellux 0.27](https://github.com/WaveboSF/Ocellux/releases/tag/v0.27)** · [Release notes](docs/RELEASE_NOTES_0.27.md)
+**[Download Ocellux 0.28](https://github.com/WaveboSF/Ocellux/releases/tag/v0.28)** · [Release notes](docs/RELEASE_NOTES_0.28.md) · [File manager and NAS previews](INSTALL.md#file-manager-thumbnails)
 
 ![Ocellux 0.27 showing Coco, a green parrot, with the screenshot menu open and Select region highlighted](docs/images/ocellux-0.27-linux.png)
 
@@ -15,11 +18,11 @@ You can also play videos and export a clip without changing the original.
 
 | Platform | Download | Checksum |
 |---|---|---|
-| Linux x86-64, per user | [Setup (.run)](https://github.com/WaveboSF/Ocellux/releases/download/v0.27/Ocellux-0.27-Setup-amd64.run) | [SHA-256](https://github.com/WaveboSF/Ocellux/releases/download/v0.27/Ocellux-0.27-Setup-amd64.run.sha256) |
-| Linux x86-64, Debian/Ubuntu | [Package (.deb)](https://github.com/WaveboSF/Ocellux/releases/download/v0.27/Ocellux-0.27-amd64.deb) | [SHA-256](https://github.com/WaveboSF/Ocellux/releases/download/v0.27/Ocellux-0.27-amd64.deb.sha256) |
-| Windows 11, x64 | [Setup version](https://github.com/WaveboSF/Ocellux/releases/download/v0.27/Ocellux-0.27-Setup-x64.exe) | [SHA-256](https://github.com/WaveboSF/Ocellux/releases/download/v0.27/Ocellux-0.27-Setup-x64.exe.sha256) |
-| Windows 11, x64 | [Portable version](https://github.com/WaveboSF/Ocellux/releases/download/v0.27/Ocellux-0.27-portable-windows-x64.exe) | [SHA-256](https://github.com/WaveboSF/Ocellux/releases/download/v0.27/Ocellux-0.27-portable-windows-x64.exe.sha256) |
-| macOS 27, Apple silicon | [Universal setup (.zip)](https://github.com/WaveboSF/Ocellux/releases/download/v0.27/Ocellux-0.27-macOS-universal-Setup.zip) | [SHA-256](https://github.com/WaveboSF/Ocellux/releases/download/v0.27/Ocellux-0.27-macOS-universal-Setup.zip.sha256) |
+| Linux x86-64, per user | [Setup (.run)](https://github.com/WaveboSF/Ocellux/releases/download/v0.28/Ocellux-0.28-Setup-amd64.run) | [SHA-256](https://github.com/WaveboSF/Ocellux/releases/download/v0.28/Ocellux-0.28-Setup-amd64.run.sha256) |
+| Linux x86-64, Debian/Ubuntu | [Package (.deb)](https://github.com/WaveboSF/Ocellux/releases/download/v0.28/Ocellux-0.28-amd64.deb) | [SHA-256](https://github.com/WaveboSF/Ocellux/releases/download/v0.28/Ocellux-0.28-amd64.deb.sha256) |
+| Windows 11, x64 | [Setup version](https://github.com/WaveboSF/Ocellux/releases/download/v0.28/Ocellux-0.28-Setup-x64.exe) | [SHA-256](https://github.com/WaveboSF/Ocellux/releases/download/v0.28/Ocellux-0.28-Setup-x64.exe.sha256) |
+| Windows 11, x64 | [Portable version](https://github.com/WaveboSF/Ocellux/releases/download/v0.28/Ocellux-0.28-portable-windows-x64.exe) | [SHA-256](https://github.com/WaveboSF/Ocellux/releases/download/v0.28/Ocellux-0.28-portable-windows-x64.exe.sha256) |
+| macOS 27, Apple silicon | [Universal setup (.zip)](https://github.com/WaveboSF/Ocellux/releases/download/v0.28/Ocellux-0.28-macOS-universal-Setup.zip) | [SHA-256](https://github.com/WaveboSF/Ocellux/releases/download/v0.28/Ocellux-0.28-macOS-universal-Setup.zip.sha256) |
 
 All five packages work offline for viewing and editing photos. Read [installation and requirements](INSTALL.md)
 before downloading. The interface is in English and German and follows the system language.
@@ -27,7 +30,17 @@ before downloading. The interface is in English and German and follows the syste
 > **Videos require a separate FFmpeg installation.** Ocellux does not include FFmpeg. Photos work without it.
 > For playback sound you also need `ffplay`. [Install FFmpeg and check your Windows 11 user PATH](INSTALL.md#ffmpeg-for-video).
 
-## Screenshots in 0.27
+## Browsing photos in 0.28
+
+- Choose **Options > File manager thumbnails…** to show previews of the current folder.
+  For network photos, check the [preview settings on each computer](INSTALL.md#file-manager-thumbnails).
+- Press **Enter** without a selection or double-click the photo to enter full screen.
+  Press **T** or right-click the picture and choose **Thumbnail strip**. Click a thumbnail
+  to open that photo. The window and full screen remember the strip separately.
+- **Shift+T** opens the grid. **Esc** returns from full screen. In a window, **Shift+W**
+  fits each photo into the available space so the window stays the same size.
+
+## Screenshots
 
 Click the screen-and-pointer button beside the wrench or choose **File > Screenshot**.
 
@@ -35,13 +48,16 @@ Click the screen-and-pointer button beside the wrench or choose **File > Screens
 - **Select region…** freezes the screen. Choose Rectangle, Circle, Polygon or Magic finger at the
   top centre. Drag inside the selection to move it, use the arrow keys for fine adjustments or
   drag an edge to resize it.
+- **Magic finger** selects connected pixels of a similar colour. Click the number beside the tool
+  and enter a tolerance from 1 to 99%. Press **Enter** to confirm the number, then click the colour.
+  On Mac displays with a camera housing, these controls sit below it.
 
 Press **Enter** to accept a selection or **Esc** to return to your previous picture. For an open
 polygon, the first **Enter** closes the outline. Choose **Save as** to keep the result. PNG preserves
 the transparent areas outside a circle or polygon.
 
 See the [selection tools and controls](docs/RELEASE_NOTES_0.27.md#selecting-a-region)
-and [screenshot requirements](INSTALL.md#screenshots-in-027).
+and [screenshot requirements](INSTALL.md#screenshots).
 
 ## Features
 
