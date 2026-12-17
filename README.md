@@ -4,11 +4,8 @@
 Browse a folder, compare photos side by side, straighten a horizon and save an edited copy.
 You can also play videos and export a clip without changing the original.
 
-**New in 0.28** · Open a folder with picture previews in Explorer, Finder or your Linux file
-manager and keep your default viewer. In Ocellux, press **T** to show thumbnails in full screen.
-On macOS, switching back restores your window size.
-Copied selections keep the visible tone corrections. After **Copy**, clear the selection with
-**Esc**, then use **Paste** to edit the copy as a new picture.
+**New in 0.28** · Preview photos in your file manager, press **T** for thumbnails in full screen
+and edit copied selections independently. Setup now shows **Pictures** and **Video** together.
 
 **[Download Ocellux 0.28](https://github.com/WaveboSF/Ocellux/releases/tag/v0.28)** · [Release notes](docs/RELEASE_NOTES_0.28.md) · [File manager and NAS previews](INSTALL.md#file-manager-thumbnails)
 
