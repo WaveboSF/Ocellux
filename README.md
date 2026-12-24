@@ -1,13 +1,13 @@
-# Ocellux 0.28
+# Ocellux 0.30
 
 **Ocellux is a free image viewer and photo editor for Linux, macOS and Windows 11.**
 Browse a folder, compare photos side by side, straighten a horizon and save an edited copy.
 You can also play videos and export a clip without changing the original.
 
-**New in 0.28** · Preview photos in your file manager, press **T** for thumbnails in full screen
-and edit copied selections independently. Setup now shows **Pictures** and **Video** together.
+**New in 0.30** · Remove small marks with the [**repair brush**](#repair-brush). Hold **Alt** and click
+to pick up the background colour, then paint over the mark.
 
-**[Download Ocellux 0.28](https://github.com/WaveboSF/Ocellux/releases/tag/v0.28)** · [Release notes](docs/RELEASE_NOTES_0.28.md) · [File manager and NAS previews](INSTALL.md#file-manager-thumbnails)
+**[Download Ocellux 0.30](https://github.com/WaveboSF/Ocellux/releases/tag/v0.30)** · [Release notes](docs/RELEASE_NOTES_0.30.md) · [File manager and NAS previews](INSTALL.md#file-manager-thumbnails)
 
 ![Ocellux 0.27 showing Coco, a green parrot, with the screenshot menu open and Select region highlighted](docs/images/ocellux-0.27-linux.png)
 
@@ -15,11 +15,11 @@ and edit copied selections independently. Setup now shows **Pictures** and **Vid
 
 | Platform | Download | Checksum |
 |---|---|---|
-| Linux x86-64, per user | [Setup (.run)](https://github.com/WaveboSF/Ocellux/releases/download/v0.28/Ocellux-0.28-Setup-amd64.run) | [SHA-256](https://github.com/WaveboSF/Ocellux/releases/download/v0.28/Ocellux-0.28-Setup-amd64.run.sha256) |
-| Linux x86-64, Debian/Ubuntu | [Package (.deb)](https://github.com/WaveboSF/Ocellux/releases/download/v0.28/Ocellux-0.28-amd64.deb) | [SHA-256](https://github.com/WaveboSF/Ocellux/releases/download/v0.28/Ocellux-0.28-amd64.deb.sha256) |
-| Windows 11, x64 | [Setup version](https://github.com/WaveboSF/Ocellux/releases/download/v0.28/Ocellux-0.28-Setup-x64.exe) | [SHA-256](https://github.com/WaveboSF/Ocellux/releases/download/v0.28/Ocellux-0.28-Setup-x64.exe.sha256) |
-| Windows 11, x64 | [Portable version](https://github.com/WaveboSF/Ocellux/releases/download/v0.28/Ocellux-0.28-portable-windows-x64.exe) | [SHA-256](https://github.com/WaveboSF/Ocellux/releases/download/v0.28/Ocellux-0.28-portable-windows-x64.exe.sha256) |
-| macOS 27, Apple silicon | [Universal setup (.zip)](https://github.com/WaveboSF/Ocellux/releases/download/v0.28/Ocellux-0.28-macOS-universal-Setup.zip) | [SHA-256](https://github.com/WaveboSF/Ocellux/releases/download/v0.28/Ocellux-0.28-macOS-universal-Setup.zip.sha256) |
+| Linux x86-64, per user | [Setup (.run)](https://github.com/WaveboSF/Ocellux/releases/download/v0.30/Ocellux-0.30-Setup-amd64.run) | [SHA-256](https://github.com/WaveboSF/Ocellux/releases/download/v0.30/Ocellux-0.30-Setup-amd64.run.sha256) |
+| Linux x86-64, Debian/Ubuntu | [Package (.deb)](https://github.com/WaveboSF/Ocellux/releases/download/v0.30/Ocellux-0.30-amd64.deb) | [SHA-256](https://github.com/WaveboSF/Ocellux/releases/download/v0.30/Ocellux-0.30-amd64.deb.sha256) |
+| Windows 11, x64 | [Setup version](https://github.com/WaveboSF/Ocellux/releases/download/v0.30/Ocellux-0.30-Setup-x64.exe) | [SHA-256](https://github.com/WaveboSF/Ocellux/releases/download/v0.30/Ocellux-0.30-Setup-x64.exe.sha256) |
+| Windows 11, x64 | [Portable version](https://github.com/WaveboSF/Ocellux/releases/download/v0.30/Ocellux-0.30-portable-windows-x64.exe) | [SHA-256](https://github.com/WaveboSF/Ocellux/releases/download/v0.30/Ocellux-0.30-portable-windows-x64.exe.sha256) |
+| macOS 27, Apple silicon | [Universal setup (.zip)](https://github.com/WaveboSF/Ocellux/releases/download/v0.30/Ocellux-0.30-macOS-universal-Setup.zip) | [SHA-256](https://github.com/WaveboSF/Ocellux/releases/download/v0.30/Ocellux-0.30-macOS-universal-Setup.zip.sha256) |
 
 All five packages work offline for viewing and editing photos. Read [installation and requirements](INSTALL.md)
 before downloading. The interface is in English and German and follows the system language.
@@ -27,7 +27,22 @@ before downloading. The interface is in English and German and follows the syste
 > **Videos require a separate FFmpeg installation.** Ocellux does not include FFmpeg. Photos work without it.
 > For playback sound you also need `ffplay`. [Install FFmpeg and check your Windows 11 user PATH](INSTALL.md#ffmpeg-for-video).
 
-## Browsing photos in 0.28
+## Repair brush
+
+The brush button is to the right of the Magic finger. Use it to cover small marks such as dust spots, symbols or
+date stamps with the surrounding colour.
+
+1. Click the brush and set its size in the number field beside it, from 1 to 99 picture pixels.
+2. Hold **Alt** (**Option** on a Mac) and click the background next to the mark. This picks up the colour of that pixel.
+3. Click or drag over the mark. If the background changes from light to dark, pick up the colour again in between.
+
+**Ctrl+Z** takes back one stroke at a time. Ocellux keeps five steps at first; raise **Undo levels** in the settings
+for longer retouching. A selection limits the brush to its area. If you have marked several pictures in the thumbnails,
+each stroke applies to all of them at the same relative position.
+
+Ocellux remembers the brush size but always starts with your last selection tool, so you never paint by accident.
+
+## Browsing photos
 
 - Choose **Options > File manager thumbnails…** to show previews of the current folder.
   For network photos, check the [preview settings on each computer](INSTALL.md#file-manager-thumbnails).
@@ -88,6 +103,7 @@ and [screenshot requirements](INSTALL.md#screenshots).
   tilt-shift and stained glass; every change can be undone.
 - **Select.** Rectangle, circle, polygon, and the **magic finger** that selects the connected area of
   similar colour with one click (tolerance 1–99). Cut, copy or crop to exactly the selected area.
+- **Repair.** Paint over small marks with a colour picked from the picture (**Alt**+click).
 - **Print.** **File > Print...** shows the page with the picture on it: printer, copies, grayscale, paper (A4 to A6,
   photo sizes, US sizes or your own), orientation, fit to the page or a scale at a resolution, centred or placed;
   **Only the selection** prints just the selection. **Save as PDF…** writes the same page as a PDF.

@@ -1,7 +1,7 @@
-# Installing Ocellux 0.28
+# Installing Ocellux 0.30
 
 Download one package for your system from the
-[0.28 release](https://github.com/WaveboSF/Ocellux/releases/tag/v0.28), together with its `.sha256`
+[0.30 release](https://github.com/WaveboSF/Ocellux/releases/tag/v0.30), together with its `.sha256`
 file, or check all of them against `SHA256SUMS`. Every package supports offline photo viewing and editing.
 [Video features require FFmpeg](#ffmpeg-for-video). Updating keeps your pictures and settings.
 When uninstalling, you can choose whether to remove your settings.
@@ -20,16 +20,16 @@ See [screenshot requirements](#screenshots) for Linux capture tools and macOS pe
 
 ## Linux
 
-**Per-user setup (`Ocellux-0.28-Setup-amd64.run`).**
+**Per-user setup (`Ocellux-0.30-Setup-amd64.run`).**
 
 1. Check the download:
 
    ```sh
-   sha256sum -c Ocellux-0.28-Setup-amd64.run.sha256
+   sha256sum -c Ocellux-0.30-Setup-amd64.run.sha256
    ```
 
 2. Double-click the file. If downloading removed its executable permission, enable **Allow executing as
-   a program** in the file's properties first, or run `chmod +x Ocellux-0.28-Setup-amd64.run`.
+   a program** in the file's properties first, or run `chmod +x Ocellux-0.30-Setup-amd64.run`.
    The file is Ocellux itself: started under this name it opens its setup window.
 3. The setup shows the installation folder, initially `~/.local/opt/Ocellux`; type or browse to another
    one if you like, choose whether to put an icon on the desktop, then choose **Install**. It installs for
@@ -39,10 +39,10 @@ See [screenshot requirements](#screenshots) for Linux capture tools and macOS pe
    pictures, settings and other files in the folder stay. Without a window: `ocellux --remove`,
    `ocellux --status`, `ocellux --install-to FOLDER`.
 
-**Debian package (`Ocellux-0.28-amd64.deb`).** Install it with Discover or with
+**Debian package (`Ocellux-0.30-amd64.deb`).** Install it with Discover or with
 
 ```sh
-sudo apt install ./Ocellux-0.28-amd64.deb
+sudo apt install ./Ocellux-0.30-amd64.deb
 ```
 
 It installs the program at `/usr/lib/ocellux` with a menu entry. On first launch, choose picture and video
@@ -56,10 +56,10 @@ viewer for the picture types you tick.
 1. Check the download in PowerShell and compare the result with the `.sha256` file:
 
    ```powershell
-   certutil -hashfile Ocellux-0.28-Setup-x64.exe SHA256
+   certutil -hashfile Ocellux-0.30-Setup-x64.exe SHA256
    ```
 
-2. Run the setup version, **`Ocellux-0.28-Setup-x64.exe`**. The downloads are not signed, so Windows may show a SmartScreen
+2. Run the setup version, **`Ocellux-0.30-Setup-x64.exe`**. The downloads are not signed, so Windows may show a SmartScreen
    warning; check the download, then choose **More info > Run anyway**.
 3. On an administrator's account Windows asks for confirmation (UAC) when the setup starts, and the setup
    asks whether to install Ocellux for all users of the computer (`Program Files\Ocellux`) or only for you
@@ -73,7 +73,7 @@ viewer for the picture types you tick.
    To change a default, go to **Settings > Apps > Default apps > Ocellux** in Windows.
    Setup leaves that page closed.
 
-The portable version, **`Ocellux-0.28-portable-windows-x64.exe`**, runs without installing.
+The portable version, **`Ocellux-0.30-portable-windows-x64.exe`**, runs without installing.
 Both versions store preferences in `%APPDATA%\ocellux\settings.toml`.
 
 ## macOS
@@ -81,7 +81,7 @@ Both versions store preferences in `%APPDATA%\ocellux\settings.toml`.
 1. Check the download:
 
    ```sh
-   shasum -a 256 -c Ocellux-0.28-macOS-universal-Setup.zip.sha256
+   shasum -a 256 -c Ocellux-0.30-macOS-universal-Setup.zip.sha256
    ```
 
 2. Extract the ZIP and open **Ocellux Setup.app**. The app and its setup are signed ad hoc, not by an
