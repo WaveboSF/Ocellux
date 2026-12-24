@@ -9,9 +9,9 @@ to pick up the background colour, then paint over the mark.
 
 **[Download Ocellux 0.30](https://github.com/WaveboSF/Ocellux/releases/tag/v0.30)** · [Release notes](docs/RELEASE_NOTES_0.30.md) · [File manager and NAS previews](INSTALL.md#file-manager-thumbnails)
 
-![Ocellux 0.27 showing Coco, a green parrot, with the screenshot menu open and Select region highlighted](docs/images/ocellux-0.27-linux.png)
+![Ocellux 0.30 showing Coco, a green parrot, while the repair brush paints over an orange date stamp in the dark background](docs/images/ocellux-0.30-linux.png)
 
-*Ocellux 0.27 on Linux. Click the screen icon beside the wrench to capture the entire screen or select a region.*
+*Ocellux 0.30 on Linux. The repair brush covers a date stamp with the colour picked up beside it.*
 
 | Platform | Download | Checksum |
 |---|---|---|
