@@ -1,25 +1,23 @@
-# Ocellux 0.30
+# Ocellux 0.31AI
 
 **Ocellux is a free image viewer and photo editor for Linux, macOS and Windows 11.**
 Browse a folder, compare photos side by side, straighten a horizon and save an edited copy.
 You can also play videos and export a clip without changing the original.
 
-**New in 0.30** · Remove small marks with the [**repair brush**](#repair-brush). Hold **Alt** and click
-to pick up the background colour, then paint over the mark.
+**New in 0.31AI** · Reduce noise and sharpen photos locally on your GPU. Turn on
+[**D-Mode**](#d-mode) next to **Horizon** to try it. The classic filters remain the default. [See D-Mode in Ocellux 0.31AI](docs/images/ocellux-0.31AI-linux.png).
 
-**[Download Ocellux 0.30](https://github.com/WaveboSF/Ocellux/releases/tag/v0.30)** · [Release notes](docs/RELEASE_NOTES_0.30.md) · [File manager and NAS previews](INSTALL.md#file-manager-thumbnails)
-
-![Ocellux 0.30 showing Coco, a green parrot, while the repair brush paints over an orange date stamp in the dark background](docs/images/ocellux-0.30-linux.png)
-
-*Ocellux 0.30 on Linux. The repair brush covers a date stamp with the colour picked up beside it.*
+**[Download Ocellux 0.31AI](https://github.com/WaveboSF/Ocellux/releases/tag/v0.31AI)** · [Release notes](docs/RELEASE_NOTES_0.31AI.md) · [Changelog](CHANGELOG.md) · [Installation](INSTALL.md) · [File manager and NAS previews](INSTALL.md#file-manager-thumbnails)
 
 | Platform | Download | Checksum |
 |---|---|---|
-| Linux x86-64, per user | [Setup (.run)](https://github.com/WaveboSF/Ocellux/releases/download/v0.30/Ocellux-0.30-Setup-amd64.run) | [SHA-256](https://github.com/WaveboSF/Ocellux/releases/download/v0.30/Ocellux-0.30-Setup-amd64.run.sha256) |
-| Linux x86-64, Debian/Ubuntu | [Package (.deb)](https://github.com/WaveboSF/Ocellux/releases/download/v0.30/Ocellux-0.30-amd64.deb) | [SHA-256](https://github.com/WaveboSF/Ocellux/releases/download/v0.30/Ocellux-0.30-amd64.deb.sha256) |
-| Windows 11, x64 | [Setup version](https://github.com/WaveboSF/Ocellux/releases/download/v0.30/Ocellux-0.30-Setup-x64.exe) | [SHA-256](https://github.com/WaveboSF/Ocellux/releases/download/v0.30/Ocellux-0.30-Setup-x64.exe.sha256) |
-| Windows 11, x64 | [Portable version](https://github.com/WaveboSF/Ocellux/releases/download/v0.30/Ocellux-0.30-portable-windows-x64.exe) | [SHA-256](https://github.com/WaveboSF/Ocellux/releases/download/v0.30/Ocellux-0.30-portable-windows-x64.exe.sha256) |
-| macOS 27, Apple silicon | [Universal setup (.zip)](https://github.com/WaveboSF/Ocellux/releases/download/v0.30/Ocellux-0.30-macOS-universal-Setup.zip) | [SHA-256](https://github.com/WaveboSF/Ocellux/releases/download/v0.30/Ocellux-0.30-macOS-universal-Setup.zip.sha256) |
+| Linux x86-64, per user | [Setup (.run)](https://github.com/WaveboSF/Ocellux/releases/download/v0.31AI/Ocellux-0.31AI-Setup-amd64.run) | [SHA-256](https://github.com/WaveboSF/Ocellux/releases/download/v0.31AI/Ocellux-0.31AI-Setup-amd64.run.sha256) |
+| Linux x86-64, Debian/Ubuntu | [Package (.deb)](https://github.com/WaveboSF/Ocellux/releases/download/v0.31AI/Ocellux-0.31AI-amd64.deb) | [SHA-256](https://github.com/WaveboSF/Ocellux/releases/download/v0.31AI/Ocellux-0.31AI-amd64.deb.sha256) |
+| Windows 11, x64 | [Setup version](https://github.com/WaveboSF/Ocellux/releases/download/v0.31AI/Ocellux-0.31AI-Setup-x64.exe) | [SHA-256](https://github.com/WaveboSF/Ocellux/releases/download/v0.31AI/Ocellux-0.31AI-Setup-x64.exe.sha256) |
+| Windows 11, x64 | [Portable ZIP](https://github.com/WaveboSF/Ocellux/releases/download/v0.31AI/Ocellux-0.31AI-windows-x64.zip) | [SHA-256](https://github.com/WaveboSF/Ocellux/releases/download/v0.31AI/Ocellux-0.31AI-windows-x64.zip.sha256) |
+| macOS 27, Apple silicon | [Apple silicon setup (.zip)](https://github.com/WaveboSF/Ocellux/releases/download/v0.31AI/Ocellux-0.31AI-macOS-arm64-Setup.zip) | [SHA-256](https://github.com/WaveboSF/Ocellux/releases/download/v0.31AI/Ocellux-0.31AI-macOS-arm64-Setup.zip.sha256) |
+
+[SHA-256 checksums for all downloads](https://github.com/WaveboSF/Ocellux/releases/download/v0.31AI/SHA256SUMS)
 
 All five packages work offline for viewing and editing photos. Read [installation and requirements](INSTALL.md)
 before downloading. The interface is in English and German and follows the system language.
@@ -27,7 +25,22 @@ before downloading. The interface is in English and German and follows the syste
 > **Videos require a separate FFmpeg installation.** Ocellux does not include FFmpeg. Photos work without it.
 > For playback sound you also need `ffplay`. [Install FFmpeg and check your Windows 11 user PATH](INSTALL.md#ffmpeg-for-video).
 
+## D-Mode
+
+Tick **D-Mode** next to **Horizon**. **Denoise** starts at 100%. Move it toward the centre
+to retain some grain. Adjust **Sharp** separately. Untick D-Mode during the same edit to
+restore both previous slider values. Use **Undo** after applying an edit.
+
+The downloads include Open Image Denoise and its models. Processing runs offline.
+We tested D-Mode on NVIDIA RTX graphics with Vulkan on Linux and Windows, and on Apple silicon
+with MoltenVK on macOS. Classic filters work independently of D-Mode.
+[See the controls and 16-bit export details](INSTALL.md#d-mode).
+
 ## Repair brush
+
+![Ocellux 0.30 showing Coco, a green parrot, while the repair brush paints over an orange date stamp in the dark background](docs/images/ocellux-0.30-linux.png)
+
+*Ocellux 0.30 on Linux. The repair brush covers a date stamp with the colour picked up beside it.*
 
 The brush button is to the right of the Magic finger. Use it to cover small marks such as dust spots, symbols or
 date stamps with the surrounding colour.
@@ -126,7 +139,7 @@ Ocellux finds an installed UpScape by itself (UpScape 1.09 or later; on Linux an
 |---|---|---|
 | Linux x86-64 | Per-user setup, Debian package | glibc 2.43 or newer; OpenGL through EGL; X11 and Wayland |
 | Windows 11 x64 | Setup version (for all users or only you, and the installation folder), portable version | A standard account installs only for itself, without administrator rights; the downloads are not signed |
-| macOS 27 or newer, Apple silicon | Universal setup | Signed ad hoc; the app also carries an Intel build for older Intel Macs (untested; the setup warns below macOS 27) |
+| macOS 27 or newer, Apple silicon | Apple silicon setup | Signed ad hoc. The setup warns below macOS 27. |
 
 ## Contributors
 
@@ -150,6 +163,9 @@ The watermark comes from the maintainer's own UpScape. The
 [third-party notices](LICENSES/) hold the full licence texts for each platform; every program carries
 them too, under **Help > Credits > Licence texts**. Warm thanks to the ArtCraft team and to everyone
 behind egui, image-rs and the other libraries Ocellux is built on.
+
+D-Mode adapts KI Denoiser 0.1. Thanks to Intel for [Open Image Denoise 3](https://github.com/RenderKit/oidn/tree/oidn3)
+and its trained models, and to ZDisket for the [Vulkan port](https://github.com/ZDisket/oidn3-vulkan).
 
 The Graphics Interchange Format(c) is the Copyright property of CompuServe Incorporated. GIF(sm) is a Service Mark property of CompuServe Incorporated.
 

@@ -10,6 +10,15 @@ GIF pictures are written with Anthony Dekker's NeuQuant colour quantization (col
 
 Format limits. These formats are limited in this build for patent and licence reasons. Canon CR3, Sony ARW in the Compressed RAW 2 format and DNG files compressed with JPEG XL are shown through the picture the camera embeds in the file; Ocellux does not develop their sensor data (some Sony cameras embed only a small picture, about 1616 x 1080). WebP and QOI pictures open, but Ocellux does not save as WebP or QOI.
 
+## D-Mode · Intel Open Image Denoise 3
+
+Thank you to Intel for Open Image Denoise 3 (alpha) and the trained models.
+Thank you to ZDisket for the unofficial Vulkan port.
+D-Mode is an unofficial adaptation of KI Denoiser 0.1 for Ocellux.
+Intel Open Image Denoise and network weights © Intel Corporation. Vulkan additions © 2026 ZDisket. Apache License 2.0.
+[Intel Open Image Denoise](https://github.com/RenderKit/oidn/tree/oidn3)
+[ZDisket Vulkan port](https://github.com/ZDisket/oidn3-vulkan)
+
 ## ArtCraft sources
 
 The ArtCraft Team publishes PhotoCraft, LightCraft, FilmCraft and the shared craft-libs. Their sources are licensed MIT OR Apache-2.0; Ocellux uses them under MIT.

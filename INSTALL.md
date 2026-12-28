@@ -1,7 +1,7 @@
-# Installing Ocellux 0.30
+# Installing Ocellux 0.31AI
 
 Download one package for your system from the
-[0.30 release](https://github.com/WaveboSF/Ocellux/releases/tag/v0.30), together with its `.sha256`
+[0.31AI release](https://github.com/WaveboSF/Ocellux/releases/tag/v0.31AI), together with its `.sha256`
 file, or check all of them against `SHA256SUMS`. Every package supports offline photo viewing and editing.
 [Video features require FFmpeg](#ffmpeg-for-video). Updating keeps your pictures and settings.
 When uninstalling, you can choose whether to remove your settings.
@@ -12,24 +12,37 @@ See [screenshot requirements](#screenshots) for Linux capture tools and macOS pe
 
 | Requirement | Linux | Windows | macOS |
 |---|---|---|---|
-| System | x86-64 with glibc 2.43 or newer | Windows 11, x64 | macOS 27 or newer, Apple silicon (an Intel build is included, untested) |
+| System | x86-64 with glibc 2.43 or newer | Windows 11, x64 | macOS 27 or newer, Apple silicon |
 | Graphics | OpenGL through EGL (Mesa or the vendor driver) | OpenGL | OpenGL |
 | Setup | none (the `.run` is the program itself; Browse… uses the desktop's file chooser or Zenity, else type the folder) | none | none |
 | Administrator rights | no (the Debian package: yes) | no (for all users: yes) | no for `~/Applications` |
 | Printing | CUPS (`lp`, `lpstat`) | the printer's Windows driver | CUPS (built in) |
 
+## D-Mode
+
+The installers include the GPU libraries and models. You can try D-Mode offline.
+On Linux and Windows, use a Vulkan graphics driver. We tested NVIDIA RTX graphics.
+The Mac download is for Apple silicon only and includes MoltenVK.
+If GPU processing is unavailable, leave D-Mode off to use the classic filters.
+
+![Ocellux on Linux showing D-Mode next to Horizon and Denoise at 100% on a generated test image](docs/images/ocellux-0.31AI-linux.png)
+
+For 16-bit output, open a native 16-bit PNG or TIFF, edit the whole picture with D-Mode
+and save as PNG or TIFF. Leave tone controls neutral and the watermark off. JPEG, added noise,
+selections, additional marked pictures and batch processing use the 8-bit path.
+
 ## Linux
 
-**Per-user setup (`Ocellux-0.30-Setup-amd64.run`).**
+**Per-user setup (`Ocellux-0.31AI-Setup-amd64.run`).**
 
 1. Check the download:
 
    ```sh
-   sha256sum -c Ocellux-0.30-Setup-amd64.run.sha256
+   sha256sum -c Ocellux-0.31AI-Setup-amd64.run.sha256
    ```
 
 2. Double-click the file. If downloading removed its executable permission, enable **Allow executing as
-   a program** in the file's properties first, or run `chmod +x Ocellux-0.30-Setup-amd64.run`.
+   a program** in the file's properties first, or run `chmod +x Ocellux-0.31AI-Setup-amd64.run`.
    The file is Ocellux itself: started under this name it opens its setup window.
 3. The setup shows the installation folder, initially `~/.local/opt/Ocellux`; type or browse to another
    one if you like, choose whether to put an icon on the desktop, then choose **Install**. It installs for
@@ -39,10 +52,10 @@ See [screenshot requirements](#screenshots) for Linux capture tools and macOS pe
    pictures, settings and other files in the folder stay. Without a window: `ocellux --remove`,
    `ocellux --status`, `ocellux --install-to FOLDER`.
 
-**Debian package (`Ocellux-0.30-amd64.deb`).** Install it with Discover or with
+**Debian package (`Ocellux-0.31AI-amd64.deb`).** Install it with Discover or with
 
 ```sh
-sudo apt install ./Ocellux-0.30-amd64.deb
+sudo apt install ./Ocellux-0.31AI-amd64.deb
 ```
 
 It installs the program at `/usr/lib/ocellux` with a menu entry. On first launch, choose picture and video
@@ -56,10 +69,10 @@ viewer for the picture types you tick.
 1. Check the download in PowerShell and compare the result with the `.sha256` file:
 
    ```powershell
-   certutil -hashfile Ocellux-0.30-Setup-x64.exe SHA256
+   certutil -hashfile Ocellux-0.31AI-Setup-x64.exe SHA256
    ```
 
-2. Run the setup version, **`Ocellux-0.30-Setup-x64.exe`**. The downloads are not signed, so Windows may show a SmartScreen
+2. Run the setup version, **`Ocellux-0.31AI-Setup-x64.exe`**. The downloads are not signed, so Windows may show a SmartScreen
    warning; check the download, then choose **More info > Run anyway**.
 3. On an administrator's account Windows asks for confirmation (UAC) when the setup starts, and the setup
    asks whether to install Ocellux for all users of the computer (`Program Files\Ocellux`) or only for you
@@ -73,7 +86,9 @@ viewer for the picture types you tick.
    To change a default, go to **Settings > Apps > Default apps > Ocellux** in Windows.
    Setup leaves that page closed.
 
-The portable version, **`Ocellux-0.30-portable-windows-x64.exe`**, runs without installing.
+For the portable version, extract **`Ocellux-0.31AI-windows-x64.zip`** into its own folder.
+Open `ocellux.exe` from that folder. Keep the three OpenImageDenoise DLLs beside it.
+Copy the whole folder when moving the portable version.
 Both versions store preferences in `%APPDATA%\ocellux\settings.toml`.
 
 ## macOS
@@ -81,7 +96,7 @@ Both versions store preferences in `%APPDATA%\ocellux\settings.toml`.
 1. Check the download:
 
    ```sh
-   shasum -a 256 -c Ocellux-0.30-macOS-universal-Setup.zip.sha256
+   shasum -a 256 -c Ocellux-0.31AI-macOS-arm64-Setup.zip.sha256
    ```
 
 2. Extract the ZIP and open **Ocellux Setup.app**. The app and its setup are signed ad hoc, not by an

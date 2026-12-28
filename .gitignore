@@ -5,6 +5,7 @@
 *.exe
 *.msi
 *.zip
+*.tar.gz
 *.sha256
 SHA256SUMS
 

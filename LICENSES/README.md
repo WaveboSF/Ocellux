@@ -7,7 +7,8 @@
   - Linux x86-64: [THIRD_PARTY_NOTICES-x86_64-unknown-linux-gnu.md](THIRD_PARTY_NOTICES-x86_64-unknown-linux-gnu.md)
   - Windows x64: [THIRD_PARTY_NOTICES-x86_64-pc-windows-gnu.md](THIRD_PARTY_NOTICES-x86_64-pc-windows-gnu.md)
   - macOS, Apple silicon: [THIRD_PARTY_NOTICES-aarch64-apple-darwin.md](THIRD_PARTY_NOTICES-aarch64-apple-darwin.md)
-  - macOS, Intel: [THIRD_PARTY_NOTICES-x86_64-apple-darwin.md](THIRD_PARTY_NOTICES-x86_64-apple-darwin.md)
+  - Archived macOS Intel notices for 0.30 only: [THIRD_PARTY_NOTICES-x86_64-apple-darwin.md](THIRD_PARTY_NOTICES-x86_64-apple-darwin.md)
 
-Every program carries the same texts: **Help > Credits > Licence texts**. Ocellux's own code is under the
+The current platform files include the Open Image Denoise and model licences. The Apple silicon file also includes MoltenVK.
+See **Help > Credits > Licence texts** and the notices distributed with each download. Ocellux's own code is under the
 [MIT License](../LICENSE).
