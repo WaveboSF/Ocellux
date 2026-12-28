@@ -4,8 +4,8 @@
 Browse a folder, compare photos side by side, straighten a horizon and save an edited copy.
 You can also play videos and export a clip without changing the original.
 
-**New in 0.31AI** · Reduce noise and sharpen photos locally on your GPU. Turn on
-[**D-Mode**](#d-mode) next to **Horizon** to try it. The classic filters remain the default. [See D-Mode in Ocellux 0.31AI](docs/images/ocellux-0.31AI-linux.png).
+**New in 0.31AI** · [**D-Mode**](#d-mode) uses
+[Intel Open Image Denoise 3 (OIDN 3)](https://github.com/RenderKit/oidn/tree/oidn3) to reduce image noise.
 
 **[Download Ocellux 0.31AI](https://github.com/WaveboSF/Ocellux/releases/tag/v0.31AI)** · [Release notes](docs/RELEASE_NOTES_0.31AI.md) · [Changelog](CHANGELOG.md) · [Installation](INSTALL.md) · [File manager and NAS previews](INSTALL.md#file-manager-thumbnails)
 
@@ -27,14 +27,10 @@ before downloading. The interface is in English and German and follows the syste
 
 ## D-Mode
 
-Tick **D-Mode** next to **Horizon**. **Denoise** starts at 100%. Move it toward the centre
-to retain some grain. Adjust **Sharp** separately. Untick D-Mode during the same edit to
-restore both previous slider values. Use **Undo** after applying an edit.
-
-The downloads include Open Image Denoise and its models. Processing runs offline.
+The downloads include OIDN 3 and its models. Processing runs offline.
 We tested D-Mode on NVIDIA RTX graphics with Vulkan on Linux and Windows, and on Apple silicon
 with MoltenVK on macOS. Classic filters work independently of D-Mode.
-[See the controls and 16-bit export details](INSTALL.md#d-mode).
+[Screenshot](docs/images/ocellux-0.31AI-linux.png) · [16-bit export details](INSTALL.md#d-mode)
 
 ## Repair brush
 
